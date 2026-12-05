@@ -1,0 +1,98 @@
+<mvc:View controllerName="sw.portal.controller.staff.AlertDetail"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m" xmlns:f="sap.ui.layout.form"
+          xmlns:app="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" app:parent="alerts">
+  <Page id="alertPage" title="{= 'Alert #' + ${a>/case_id} }" showNavButton="true" navButtonPress=".onNavBack"
+        class="sapUiResponsiveContentPadding">
+    <headerContent>
+      <Button text="Back to all alerts" icon="sap-icon://list" press=".onAll"/>
+    </headerContent>
+
+    <!-- Summary -->
+    <VBox class="swCard swWide">
+      <HBox justifyContent="SpaceBetween" alignItems="Start" wrap="Wrap">
+        <VBox>
+          <Title text="{a>/title}" level="H2" wrapping="true"/>
+          <Text text="{a>/subtitle}" class="swMuted"/>
+        </VBox>
+        <HBox>
+          <ObjectStatus text="{path: 'a>/severity', formatter: '.fmtSeverity'}" state="{path: 'a>/severity', formatter: '.fmtSeverityState'}" inverted="true" class="sapUiSmallMarginEnd"/>
+          <ObjectStatus text="{path: 'a>/status', formatter: '.fmtCaseStatus'}" state="{path: 'a>/status', formatter: '.fmtCaseState'}" inverted="true"/>
+        </HBox>
+      </HBox>
+    </VBox>
+
+    <!-- Step 1 -->
+    <Title text="1. What the system found" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <VBox class="swCard swWide">
+      <List items="{a>/reasons}" showSeparators="None" backgroundDesign="Transparent">
+        <StandardListItem title="{a>}" icon="sap-icon://message-warning" wrapping="true"/>
+      </List>
+      <MessageStrip text="{= 'Suggested next step: ' + ${a>/recommended} }" type="Information" showIcon="true" class="sapUiSmallMarginTop"/>
+    </VBox>
+
+    <!-- Step 2 -->
+    <Title text="2. The numbers" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <VBox class="swCard swWide">
+      <FlexBox wrap="Wrap" items="{a>/facts}">
+        <VBox class="swFact">
+          <Text text="{a>label}" class="swMuted"/>
+          <ObjectStatus text="{a>value}" state="{a>state}" class="swFactValue"/>
+        </VBox>
+      </FlexBox>
+      <Table items="{a>/checks}" visible="{= ${a>/checks}.length > 0 }" headerText="Every check made on this bill" class="sapUiSmallMarginTop">
+        <columns><Column width="3rem"/><Column><Text text="Check"/></Column><Column minScreenWidth="Tablet" demandPopin="true"><Text text="Detail"/></Column></columns>
+        <items><ColumnListItem><cells>
+          <core:Icon src="{= ${a>passed} ? 'sap-icon://sys-enter-2' : 'sap-icon://error' }" color="{= ${a>passed} ? '#188918' : '#bb0000' }"/>
+          <Text text="{a>label}"/>
+          <Text text="{a>detail}" class="swMuted"/>
+        </cells></ColumnListItem></items>
+      </Table>
+      <Panel headerText="Technical details (for analysts)" expandable="true" expanded="false" class="sapUiSmallMarginTop">
+        <Text text="{a>/tech}" class="swPre" renderWhitespace="true"/>
+      </Panel>
+    </VBox>
+
+    <!-- Step 3: decision -->
+    <Title text="3. Your decision" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <VBox class="swCard swWide" visible="{a>/active}">
+      <Text text="Choose one option. A short explanation under each one says exactly what will happen."/>
+      <List id="decisionList" items="{a>/options}" mode="SingleSelectLeft" selectionChange=".onPick" includeItemInSelection="true" showSeparators="Inner" class="sapUiSmallMarginTop">
+        <StandardListItem title="{a>label}" description="{a>help}" icon="{a>icon}" wrapping="true"/>
+      </List>
+      <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" columnsL="1" columnsM="1"
+                    visible="{= !!${a>/pick} }" class="sapUiSmallMarginTop">
+        <Label text="Correct amount (₹)" visible="{= ${a>/pick/action} === 'correct' }" required="true"/>
+        <Input id="amountInput" value="{a>/amount}" type="Number" visible="{= ${a>/pick/action} === 'correct' }"
+               description="worked out from the meter readings"/>
+        <Label text="Reason" required="{= !!${a>/pick/needReason} }"/>
+        <TextArea id="reasonInput" value="{a>/reason}" valueLiveUpdate="true" rows="2" width="100%"
+                  placeholder="{= ${a>/pick/needReason} ? 'Required – e.g. what you checked and why' : 'Optional note for the record' }"/>
+        <Label text="Tell the customer?"/>
+        <CheckBox id="notifyBox" selected="{a>/notify}" text="Yes, send this message to the customer's portal"/>
+        <Label text="Message" visible="{a>/notify}"/>
+        <TextArea value="{a>/message}" valueLiveUpdate="true" rows="3" width="100%" visible="{a>/notify}"/>
+      </f:SimpleForm>
+      <HBox justifyContent="End" class="sapUiSmallMarginTop">
+        <Button id="submitDecision" text="{= ${a>/pick} ? 'Submit: ' + ${a>/pick/label} : 'Pick an option above' }"
+                type="Emphasized" enabled="{= !!${a>/pick} }" press=".onSubmit"/>
+      </HBox>
+    </VBox>
+    <VBox class="swCard swWide" visible="{= !${a>/active} }">
+      <MessageStrip text="{a>/doneText}" type="Success" showIcon="true"/>
+      <HBox class="sapUiSmallMarginTop">
+        <Button text="Go to the next alert" type="Emphasized" icon="sap-icon://navigation-right-arrow" press=".onNext" class="sapUiSmallMarginEnd"/>
+        <Button text="Back to all alerts" press=".onAll"/>
+      </HBox>
+    </VBox>
+
+    <!-- History -->
+    <Title text="History" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <VBox class="swCard swWide">
+      <List items="{a>/audit}" noDataText="No one has reviewed this alert yet." showSeparators="Inner">
+        <StandardListItem title="{path: 'a>action', formatter: '.fmtAction'}"
+                          description="{parts: ['a>actor', 'a>details/reason'], formatter: '.fmtWho'}"
+                          info="{path: 'a>at', formatter: '.fmtDateTime'}" icon="sap-icon://history" wrapping="true"/>
+      </List>
+    </VBox>
+  </Page>
+</mvc:View>

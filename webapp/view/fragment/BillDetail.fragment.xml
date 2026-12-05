@@ -1,0 +1,29 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+  <Dialog id="billDialog" title="{= 'Bill ' + ${bd>/bill_id} + ' · ' + ${bd>/month} }" contentWidth="46rem" resizable="true" draggable="true">
+    <VBox class="sapUiSmallMargin">
+      <MessageStrip text="{bd>/headline}" type="{bd>/headlineType}" showIcon="true" class="sapUiSmallMarginBottom"/>
+      <FlexBox wrap="Wrap" items="{bd>/facts}">
+        <VBox class="swFact">
+          <Text text="{bd>label}" class="swMuted"/>
+          <ObjectStatus text="{bd>value}" state="{bd>state}" class="swFactValue"/>
+        </VBox>
+      </FlexBox>
+      <Table items="{bd>/checks}" headerText="Checks made" class="sapUiSmallMarginTop">
+        <columns><Column width="3rem"/><Column><Text text="Check"/></Column><Column minScreenWidth="Tablet" demandPopin="true"><Text text="Detail"/></Column></columns>
+        <items><ColumnListItem><cells>
+          <core:Icon src="{= ${bd>passed} ? 'sap-icon://sys-enter-2' : 'sap-icon://error' }" color="{= ${bd>passed} ? '#188918' : '#bb0000' }"/>
+          <Text text="{bd>label}"/>
+          <Text text="{bd>detail}" class="swMuted"/>
+        </cells></ColumnListItem></items>
+      </Table>
+      <List headerText="Customer questions about this bill" items="{bd>/questions}" noDataText="The customer hasn't asked anything about this bill." class="sapUiSmallMarginTop">
+        <StandardListItem title="{bd>text_redacted}" description="{= ${bd>complaint_id} + ' · ' + ${bd>team} }"
+                          info="{path: 'bd>status', formatter: '.fmtTicketStatus'}" infoState="{path: 'bd>status', formatter: '.fmtTicketState'}" wrapping="true"/>
+      </List>
+    </VBox>
+    <buttons>
+      <Button text="Open the alert and decide" type="Emphasized" press=".onOpenCase" visible="{= !!${bd>/case_id} }"/>
+      <Button text="Close" press=".onCloseDialog"/>
+    </buttons>
+  </Dialog>
+</core:FragmentDefinition>

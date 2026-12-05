@@ -1,0 +1,46 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form"
+                         xmlns:app="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1">
+  <Dialog id="checkDialog" title="Test a draft bill" contentWidth="48rem" resizable="true" draggable="true">
+    <VBox class="sapUiSmallMargin">
+      <Text text="See how the system judges a draft bill. It recalculates the bill from the trusted meter readings and price list. Nothing is saved – real drafts from the billing system are checked automatically and appear in the Bills list. Not sure what to type? Load an example first."/>
+      <HBox class="sapUiSmallMarginTopBottom" wrap="Wrap">
+        <Button text="Load example: a wrong bill" icon="sap-icon://document" press=".onExample" app:ex="over" class="sapUiSmallMarginEnd"/>
+        <Button text="Load example: a correct bill" icon="sap-icon://document" press=".onExample" app:ex="ok"/>
+      </HBox>
+      <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="5" labelSpanM="5" columnsL="2" columnsM="2">
+        <core:Title text="Bill"/>
+        <Label text="Bill number"/><Input value="{bc>/bill_id}"/>
+        <Label text="Customer"/><Input value="{bc>/customer_id}" placeholder="e.g. C001"/>
+        <Label text="Billing month"/><Input value="{bc>/billing_month}" placeholder="YYYY-MM"/>
+        <Label text="Amount on the bill (₹)"/><Input value="{bc>/draft_amount_inr}" type="Number"/>
+        <core:Title text="Meter and price"/>
+        <Label text="Start reading (kL)"/><Input value="{bc>/opening_reading_kl}" type="Number"/>
+        <Label text="End reading (kL)"/><Input value="{bc>/closing_reading_kl}" type="Number"/>
+        <Label text="Water billed (kL)"/><Input value="{bc>/billed_usage_kl}" type="Number"/>
+        <Label text="Price per kL (₹)"/><Input value="{bc>/rate_inr_per_kl}" type="Number"/>
+        <Label text="Fixed charge (₹)"/><Input value="{bc>/fixed_charge_inr}" type="Number"/>
+      </f:SimpleForm>
+      <VBox visible="{= !!${bcr>/decision} }" class="sapUiSmallMarginTop">
+        <MessageStrip text="{bcr>/headline}" type="{bcr>/type}" showIcon="true"/>
+        <FlexBox wrap="Wrap" items="{bcr>/facts}" class="sapUiSmallMarginTop">
+          <VBox class="swFact">
+            <Text text="{bcr>label}" class="swMuted"/>
+            <ObjectStatus text="{bcr>value}" state="{bcr>state}" class="swFactValue"/>
+          </VBox>
+        </FlexBox>
+        <Table items="{bcr>/checks}" headerText="Checks made">
+          <columns><Column width="3rem"/><Column><Text text="Check"/></Column><Column minScreenWidth="Tablet" demandPopin="true"><Text text="Detail"/></Column></columns>
+          <items><ColumnListItem><cells>
+            <core:Icon src="{= ${bcr>passed} ? 'sap-icon://sys-enter-2' : 'sap-icon://error' }" color="{= ${bcr>passed} ? '#188918' : '#bb0000' }"/>
+            <Text text="{bcr>label}"/>
+            <Text text="{bcr>detail}" class="swMuted"/>
+          </cells></ColumnListItem></items>
+        </Table>
+      </VBox>
+    </VBox>
+    <buttons>
+      <Button text="Check this bill" type="Emphasized" icon="sap-icon://inspection" press=".onRunCheck"/>
+      <Button text="Close" press=".onCloseDialog"/>
+    </buttons>
+  </Dialog>
+</core:FragmentDefinition>

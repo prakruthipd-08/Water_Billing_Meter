@@ -1,0 +1,601 @@
+complaint_id,customer_id,created_at_ist,bill_id,complaint_text
+Q0101,C003,2025-03-02 08:00:00,B0023,"Hello, I think I was charged twice Kindly resolve this."
+Q0157,C004,2025-03-02 10:00:00,B0034,"Hi team, My bill is higher than expected Thank you."
+Q0487,C012,2025-03-02 15:00:00,,"Hi team, No water is available at our premises Please check."
+Q0351,C009,2025-03-02 23:00:00,,"Hello, No water is available at our premises Thank you."
+Q0164,C009,2025-03-03 11:00:00,,"Hello, Please explain the payment options Thank you."
+Q0252,C002,2025-03-03 15:00:00,,Please check the water connection Kindly resolve this.
+Q0358,C008,2025-03-03 21:00:00,,Please help. Please inspect the meter Kindly resolve this.
+Q0584,C012,2025-03-04 02:00:00,B0122,Please help. Please explain the extra charge
+Q0468,C009,2025-03-05 10:00:00,,Please help. The water pressure is very low Please check.
+Q0099,C002,2025-03-05 19:00:00,,"Hi team, Meter value seems inaccurate Thank you."
+Q0535,C011,2025-03-06 07:00:00,,Where is the tariff information? Please check.
+Q0585,C002,2025-03-07 19:00:00,,"Hi team, How can I update my contact details? Kindly resolve this."
+Q0248,C009,2025-03-08 05:00:00,,Where can I find payment history?
+Q0184,C011,2025-03-08 15:00:00,,"Hello, My meter display is stuck Please check."
+Q0339,C001,2025-03-09 01:00:00,B0001,"Hello, I think I was charged twice Thank you."
+Q0328,C002,2025-03-10 17:00:00,,"Hi team, Water supply stopped this morning Kindly resolve this."
+Q0082,C007,2025-03-10 21:00:00,,The invoice download button does not work Please check.
+Q0269,C001,2025-03-12 04:00:00,,Where is the tariff information? Thank you.
+Q0318,C006,2025-03-12 23:00:00,,Meter value seems inaccurate Thank you.
+Q0431,C007,2025-03-13 10:00:00,,"Hello, The meter reading looks wrong"
+Q0134,C006,2025-03-13 14:00:00,,Please help. No water is available at our premises
+Q0087,C008,2025-03-14 05:00:00,B0078,I think I was charged twice Kindly resolve this.
+Q0346,C001,2025-03-14 10:00:00,,"Hi team, Where can I find payment history? Thank you."
+Q0086,C009,2025-03-14 12:00:00,,Please help. Where can I find payment history? Thank you.
+Q0453,C006,2025-03-14 23:00:00,,"Hi team, The billing PDF fails to open"
+Q0596,C011,2025-03-15 00:00:00,B0111,"Hi team, Please explain the extra charge Kindly resolve this."
+Q0193,C007,2025-03-16 16:00:00,,Please help. The meter reading looks wrong Please check.
+Q0162,C012,2025-03-17 20:00:00,,"Hello, The meter reading looks wrong"
+Q0121,C011,2025-03-18 02:00:00,B0111,Please help. I think I was charged twice
+Q0581,C002,2025-03-18 05:00:00,,Please help. Meter value seems inaccurate Kindly resolve this.
+Q0251,C006,2025-03-18 10:00:00,,The water pressure is very low
+Q0220,C010,2025-03-19 10:00:00,B0100,Please explain the extra charge Thank you.
+Q0176,C006,2025-03-19 10:00:00,,Please inspect the meter Please check.
+Q0186,C004,2025-03-19 13:00:00,,"Hi team, Supply is intermittent Thank you."
+Q0054,C006,2025-03-19 16:00:00,B0056,Please explain the extra charge Please check.
+Q0497,C012,2025-03-22 21:00:00,,Meter value seems inaccurate Thank you.
+Q0122,C007,2025-03-24 18:00:00,,"Hello, My meter display is stuck"
+Q0364,C008,2025-03-24 19:00:00,B0078,I think I was charged twice Please check.
+Q0390,C005,2025-03-26 11:00:00,B0045,The invoice total seems incorrect Thank you.
+Q0337,C011,2025-03-27 13:00:00,,Supply is intermittent
+Q0540,C001,2025-03-27 20:00:00,B0001,"Hi team, My bill is higher than expected Thank you."
+Q0208,C003,2025-03-28 04:00:00,,"Hi team, No water is available at our premises Thank you."
+Q0206,C012,2025-03-28 11:00:00,B0122,Please help. My bill is higher than expected
+Q0223,C005,2025-03-28 21:00:00,,How do I change my account details? Kindly resolve this.
+Q0508,C007,2025-03-31 06:00:00,,"Hi team, Download invoice gives an error"
+Q0370,C009,2025-04-01 15:00:00,,How do I change my account details? Thank you.
+Q0388,C012,2025-04-01 19:00:00,,Please help. How do I change my account details?
+Q0593,C006,2025-04-02 01:00:00,,"Hello, Meter value seems inaccurate"
+Q0260,C005,2025-04-02 15:00:00,,"Hi team, How do I change my account details? Kindly resolve this."
+Q0048,C005,2025-04-02 15:00:00,B0046,"Hi team, I think I was charged twice"
+Q0572,C005,2025-04-03 11:00:00,,"Hi team, Supply is intermittent Thank you."
+Q0199,C004,2025-04-03 23:00:00,,No water is available at our premises Please check.
+Q0262,C001,2025-04-03 23:00:00,,Download invoice gives an error
+Q0436,C006,2025-04-04 07:00:00,B0057,"Hello, The amount charged does not match my usage Please check."
+Q0214,C004,2025-04-04 13:00:00,,"Hi team, Unable to download my invoice Please check."
+Q0171,C007,2025-04-05 01:00:00,,Please help. Please inspect the meter
+Q0320,C006,2025-04-05 07:00:00,,"Hello, Please inspect the meter"
+Q0329,C004,2025-04-06 04:00:00,,"Hello, Where can I find payment history? Please check."
+Q0509,C002,2025-04-07 06:00:00,,The portal will not load my bill Kindly resolve this.
+Q0534,C001,2025-04-07 16:00:00,,"Hello, Supply is intermittent"
+Q0438,C006,2025-04-07 20:00:00,,"Hi team, Water supply stopped this morning Please check."
+Q0225,C005,2025-04-10 09:00:00,,Please help. Meter value seems inaccurate Thank you.
+Q0356,C002,2025-04-10 11:00:00,,"Hello, The water pressure is very low Kindly resolve this."
+Q0411,C005,2025-04-10 22:00:00,,Water supply stopped this morning Kindly resolve this.
+Q0254,C004,2025-04-11 10:00:00,,"Hello, Meter value seems inaccurate Thank you."
+Q0088,C008,2025-04-11 18:00:00,,"Hi team, The invoice download button does not work Thank you."
+Q0071,C011,2025-04-12 13:00:00,,Please help. How can I update my contact details?
+Q0599,C007,2025-04-12 17:00:00,,"Hello, Where is the tariff information?"
+Q0079,C008,2025-04-12 19:00:00,,Please inspect the meter Kindly resolve this.
+Q0590,C003,2025-04-13 03:00:00,,Please help. The billing PDF fails to open Thank you.
+Q0278,C010,2025-04-13 14:00:00,,"Hello, Please explain the payment options Please check."
+Q0128,C010,2025-04-14 01:00:00,,Please help. Unable to download my invoice Kindly resolve this.
+Q0111,C011,2025-04-16 22:00:00,,Please help. The water pressure is very low Kindly resolve this.
+Q0207,C009,2025-04-16 23:00:00,B0090,"Hello, The invoice total seems incorrect"
+Q0493,C003,2025-04-17 19:00:00,,The meter reading looks wrong
+Q0092,C010,2025-04-17 20:00:00,B0101,Please help. The invoice total seems incorrect Thank you.
+Q0518,C005,2025-04-17 23:00:00,,"Hello, Where can I find payment history? Kindly resolve this."
+Q0107,C006,2025-04-18 07:00:00,B0057,"Hi team, Please explain the extra charge Please check."
+Q0478,C002,2025-04-19 01:00:00,,"Hi team, The reading has not updated Please check."
+Q0300,C012,2025-04-19 16:00:00,,Please help. The portal will not load my bill
+Q0496,C008,2025-04-20 10:00:00,,No water is available at our premises Thank you.
+Q0068,C002,2025-04-21 07:00:00,B0013,Please explain the extra charge Kindly resolve this.
+Q0544,C001,2025-04-21 08:00:00,,"Hello, Water supply stopped this morning Thank you."
+Q0459,C011,2025-04-21 20:00:00,,Please help. The invoice download button does not work Please check.
+Q0065,C005,2025-04-21 20:00:00,,"Hello, How do I change my account details? Thank you."
+Q0537,C009,2025-04-21 21:00:00,,Please help. Where is the tariff information? Please check.
+Q0499,C005,2025-04-23 04:00:00,B0046,Please explain the extra charge Please check.
+Q0467,C003,2025-04-23 10:00:00,,"Hello, My meter display is stuck"
+Q0061,C001,2025-04-24 01:00:00,,"Hi team, Unable to download my invoice Kindly resolve this."
+Q0582,C012,2025-04-24 02:00:00,B0123,The amount charged does not match my usage
+Q0185,C005,2025-04-24 06:00:00,B0046,I think I was charged twice Please check.
+Q0330,C003,2025-04-24 10:00:00,,"Hello, Water supply stopped this morning Kindly resolve this."
+Q0224,C009,2025-04-25 19:00:00,,"Hello, The meter reading looks wrong Kindly resolve this."
+Q0228,C007,2025-04-26 16:00:00,,Please help. The water pressure is very low Kindly resolve this.
+Q0266,C011,2025-04-26 16:00:00,,Meter value seems inaccurate Thank you.
+Q0439,C003,2025-04-26 19:00:00,,Download invoice gives an error Please check.
+Q0175,C011,2025-04-27 03:00:00,,"Hi team, Please explain the payment options Kindly resolve this."
+Q0539,C005,2025-04-27 08:00:00,B0046,My bill is higher than expected Thank you.
+Q0296,C005,2025-04-27 23:00:00,,"Hi team, Unable to download my invoice Please check."
+Q0226,C001,2025-04-28 01:00:00,B0002,Please explain the extra charge
+Q0500,C003,2025-04-28 19:00:00,,"Hi team, The portal will not load my bill Thank you."
+Q0038,C004,2025-04-28 20:00:00,,Please help. Where can I find payment history?
+Q0426,C002,2025-04-29 15:00:00,,"Hi team, The meter reading looks wrong"
+Q0420,C009,2025-05-01 04:00:00,B0090,I think I was charged twice Kindly resolve this.
+Q0413,C007,2025-05-02 06:00:00,,"Hi team, Unable to download my invoice Thank you."
+Q0464,C006,2025-05-03 01:00:00,,"Hello, Please check the water connection"
+Q0548,C010,2025-05-03 04:00:00,,"Hello, My meter display is stuck Kindly resolve this."
+Q0523,C003,2025-05-03 11:00:00,,"Hello, Meter value seems inaccurate Kindly resolve this."
+Q0491,C011,2025-05-03 21:00:00,,"Hi team, The reading has not updated Thank you."
+Q0395,C003,2025-05-05 17:00:00,,Please check the water connection Thank you.
+Q0424,C006,2025-05-05 22:00:00,,Please help. Please explain the payment options Please check.
+Q0334,C004,2025-05-07 22:00:00,,"Hi team, How can I update my contact details? Thank you."
+Q0481,C009,2025-05-08 09:00:00,B0091,"Hi team, My bill is higher than expected Thank you."
+Q0586,C009,2025-05-10 00:00:00,,"Hello, No water is available at our premises"
+Q0166,C006,2025-05-11 11:00:00,,Please help. How can I update my contact details? Kindly resolve this.
+Q0319,C009,2025-05-11 18:00:00,B0091,"Hi team, The invoice total seems incorrect"
+Q0333,C009,2025-05-11 23:00:00,,The portal will not load my bill Please check.
+Q0057,C010,2025-05-12 01:00:00,,"Hi team, Please inspect the meter Thank you."
+Q0219,C010,2025-05-12 07:00:00,B0102,"Hi team, My bill is higher than expected Kindly resolve this."
+Q0391,C003,2025-05-13 06:00:00,,"Hello, No water is available at our premises"
+Q0463,C007,2025-05-13 12:00:00,,Download invoice gives an error Thank you.
+Q0575,C006,2025-05-13 22:00:00,,Please help. Where is the tariff information? Thank you.
+Q0105,C007,2025-05-15 23:00:00,,"Hello, Where can I find payment history? Kindly resolve this."
+Q0461,C005,2025-05-15 23:00:00,,"Hi team, The meter reading looks wrong Kindly resolve this."
+Q0550,C005,2025-05-16 02:00:00,,"Hello, The reading has not updated Kindly resolve this."
+Q0568,C012,2025-05-16 11:00:00,,How do I change my account details? Thank you.
+Q0516,C010,2025-05-17 09:00:00,,"Hello, Water supply stopped this morning Thank you."
+Q0104,C011,2025-05-17 20:00:00,,"Hello, The billing PDF fails to open"
+Q0583,C011,2025-05-18 02:00:00,,"Hi team, Unable to download my invoice"
+Q0504,C002,2025-05-18 06:00:00,B0014,Please help. My bill is higher than expected Kindly resolve this.
+Q0167,C007,2025-05-20 11:00:00,,Please help. The invoice download button does not work Please check.
+Q0194,C010,2025-05-20 17:00:00,,The water pressure is very low
+Q0221,C012,2025-05-21 02:00:00,B0124,"Hi team, My bill is higher than expected Thank you."
+Q0161,C006,2025-05-21 10:00:00,,Where is the tariff information?
+Q0189,C006,2025-05-21 16:00:00,,The invoice download button does not work Kindly resolve this.
+Q0138,C011,2025-05-22 06:00:00,,Please help. Please inspect the meter Kindly resolve this.
+Q0502,C001,2025-05-24 08:00:00,B0003,"Hi team, I think I was charged twice Please check."
+Q0336,C007,2025-05-25 20:00:00,B0069,My bill is higher than expected
+Q0284,C011,2025-05-25 21:00:00,,"Hello, The meter reading looks wrong Please check."
+Q0283,C010,2025-05-27 21:00:00,,"Hi team, The invoice download button does not work Thank you."
+Q0354,C004,2025-05-28 05:00:00,,Supply is intermittent Thank you.
+Q0091,C011,2025-05-28 09:00:00,,The invoice download button does not work
+Q0291,C009,2025-05-28 15:00:00,,"Hello, Please explain the payment options Thank you."
+Q0198,C005,2025-05-28 17:00:00,B0047,I think I was charged twice
+Q0317,C007,2025-05-28 22:00:00,,"Hello, How can I update my contact details?"
+Q0211,C003,2025-05-29 02:00:00,,"Hi team, Please inspect the meter Please check."
+Q0530,C007,2025-05-31 04:00:00,,"Hello, The reading has not updated Thank you."
+Q0485,C012,2025-05-31 14:00:00,,"Hello, The portal will not load my bill"
+Q0423,C005,2025-05-31 20:00:00,,Please help. No water is available at our premises Thank you.
+Q0362,C001,2025-06-01 03:00:00,,Please help. Unable to download my invoice
+Q0299,C011,2025-06-02 08:00:00,B0114,Please help. The amount charged does not match my usage
+Q0135,C003,2025-06-02 17:00:00,B0026,Please help. I think I was charged twice
+Q0567,C004,2025-06-03 06:00:00,,Supply is intermittent
+Q0513,C009,2025-06-03 10:00:00,,"Hi team, No water is available at our premises Kindly resolve this."
+Q0084,C001,2025-06-05 12:00:00,,"Hi team, The water pressure is very low Thank you."
+Q0312,C012,2025-06-05 17:00:00,,Where is the tariff information? Kindly resolve this.
+Q0147,C004,2025-06-05 20:00:00,B0037,"Hi team, My bill is higher than expected Thank you."
+Q0190,C006,2025-06-06 18:00:00,B0059,"Hello, The invoice total seems incorrect Thank you."
+Q0050,C007,2025-06-07 03:00:00,,"Hi team, Please explain the payment options Kindly resolve this."
+Q0052,C012,2025-06-07 20:00:00,,Please help. Please check the water connection Please check.
+Q0298,C002,2025-06-08 09:00:00,,"Hi team, Download invoice gives an error Kindly resolve this."
+Q0159,C003,2025-06-08 12:00:00,,How do I change my account details? Thank you.
+Q0594,C007,2025-06-08 13:00:00,,Supply is intermittent Kindly resolve this.
+Q0342,C003,2025-06-09 03:00:00,,"Hi team, The billing PDF fails to open Thank you."
+Q0552,C008,2025-06-09 04:00:00,,"Hi team, Download invoice gives an error Kindly resolve this."
+Q0458,C003,2025-06-09 09:00:00,,"Hi team, Please check the water connection Thank you."
+Q0270,C004,2025-06-09 11:00:00,,"Hello, No water is available at our premises Kindly resolve this."
+Q0247,C004,2025-06-10 16:00:00,B0037,The invoice total seems incorrect Please check.
+Q0129,C009,2025-06-11 02:00:00,B0092,Please help. The amount charged does not match my usage Kindly resolve this.
+Q0338,C009,2025-06-12 10:00:00,,"Hello, The portal will not load my bill"
+Q0246,C005,2025-06-12 10:00:00,,Please help. My meter display is stuck
+Q0465,C003,2025-06-12 22:00:00,,The meter reading looks wrong Please check.
+Q0361,C006,2025-06-13 01:00:00,,"Hello, The reading has not updated"
+Q0532,C006,2025-06-13 03:00:00,,Please explain the payment options Kindly resolve this.
+Q0366,C012,2025-06-13 17:00:00,,"Hello, Meter value seems inaccurate"
+Q0236,C011,2025-06-13 20:00:00,,"Hi team, Supply is intermittent Thank you."
+Q0116,C003,2025-06-13 20:00:00,,"Hi team, No water is available at our premises Kindly resolve this."
+Q0466,C009,2025-06-14 01:00:00,,Please help. My meter display is stuck Thank you.
+Q0365,C003,2025-06-14 04:00:00,,"Hi team, The meter reading looks wrong Please check."
+Q0177,C002,2025-06-14 06:00:00,B0015,The amount charged does not match my usage
+Q0355,C002,2025-06-15 15:00:00,,Please help. The water pressure is very low Please check.
+Q0178,C007,2025-06-16 08:00:00,,"Hello, The meter reading looks wrong Please check."
+Q0114,C008,2025-06-16 08:00:00,,"Hi team, Supply is intermittent Kindly resolve this."
+Q0256,C008,2025-06-17 13:00:00,,"Hello, How can I update my contact details?"
+Q0272,C003,2025-06-19 01:00:00,B0026,I think I was charged twice Please check.
+Q0234,C004,2025-06-19 01:00:00,,"Hi team, How can I update my contact details?"
+Q0293,C009,2025-06-19 12:00:00,,"Hi team, Where can I find payment history? Kindly resolve this."
+Q0422,C008,2025-06-19 18:00:00,,Please help. How can I update my contact details? Thank you.
+Q0316,C004,2025-06-19 22:00:00,,"Hi team, The water pressure is very low Thank you."
+Q0433,C004,2025-06-20 11:00:00,,"Hi team, How do I change my account details? Kindly resolve this."
+Q0470,C008,2025-06-20 16:00:00,,Supply is intermittent Thank you.
+Q0412,C006,2025-06-22 00:00:00,,"Hi team, Where is the tariff information?"
+Q0382,C012,2025-06-22 03:00:00,,My meter display is stuck Please check.
+Q0352,C006,2025-06-22 12:00:00,,"Hi team, The invoice download button does not work"
+Q0533,C012,2025-06-22 16:00:00,,The billing PDF fails to open Please check.
+Q0455,C002,2025-06-23 10:00:00,,Download invoice gives an error Thank you.
+Q0103,C008,2025-06-24 04:00:00,,"Hi team, How do I change my account details? Thank you."
+Q0379,C010,2025-06-24 23:00:00,,"Hi team, Where is the tariff information? Please check."
+Q0275,C002,2025-06-25 07:00:00,B0015,I think I was charged twice Please check.
+Q0165,C011,2025-06-25 20:00:00,B0114,The amount charged does not match my usage Kindly resolve this.
+Q0430,C008,2025-06-26 08:00:00,,Please help. Please check the water connection Thank you.
+Q0381,C004,2025-06-26 09:00:00,,"Hello, Supply is intermittent Kindly resolve this."
+Q0144,C007,2025-06-26 13:00:00,,Please help. The reading has not updated Kindly resolve this.
+Q0414,C004,2025-06-27 22:00:00,B0037,Please help. I think I was charged twice Thank you.
+Q0398,C007,2025-06-28 06:00:00,,How do I change my account details? Kindly resolve this.
+Q0271,C010,2025-06-29 08:00:00,,"Hello, No water is available at our premises"
+Q0294,C011,2025-06-29 15:00:00,,No water is available at our premises Kindly resolve this.
+Q0566,C003,2025-07-01 22:00:00,,"Hello, Unable to download my invoice Kindly resolve this."
+Q0573,C004,2025-07-02 00:00:00,,"Hello, Where can I find payment history? Kindly resolve this."
+Q0369,C003,2025-07-03 15:00:00,B0027,Please help. I think I was charged twice Thank you.
+Q0542,C004,2025-07-04 06:00:00,,"Hello, Please explain the payment options Kindly resolve this."
+Q0200,C007,2025-07-04 12:00:00,,"Hello, Supply is intermittent Thank you."
+Q0102,C005,2025-07-04 22:00:00,B0049,Please help. My bill is higher than expected
+Q0287,C009,2025-07-05 15:00:00,,"Hello, The billing PDF fails to open Kindly resolve this."
+Q0363,C002,2025-07-05 21:00:00,,"Hi team, The reading has not updated"
+Q0409,C003,2025-07-05 23:00:00,,"Hi team, How can I update my contact details? Kindly resolve this."
+Q0169,C007,2025-07-05 23:00:00,,Please help. Where can I find payment history? Thank you.
+Q0155,C002,2025-07-06 13:00:00,,Where is the tariff information? Please check.
+Q0341,C007,2025-07-08 13:00:00,,"Hi team, Meter value seems inaccurate Please check."
+Q0173,C007,2025-07-09 00:00:00,,"Hi team, Where is the tariff information? Please check."
+Q0232,C012,2025-07-09 23:00:00,,Please help. Water supply stopped this morning Thank you.
+Q0042,C007,2025-07-10 08:00:00,,Please help. Supply is intermittent Please check.
+Q0580,C007,2025-07-10 14:00:00,B0071,Please help. I think I was charged twice Please check.
+Q0143,C004,2025-07-10 20:00:00,,How do I change my account details? Thank you.
+Q0241,C006,2025-07-10 21:00:00,,The invoice download button does not work Thank you.
+Q0505,C002,2025-07-11 15:00:00,,"Hello, Unable to download my invoice Thank you."
+Q0554,C012,2025-07-12 03:00:00,B0126,"Hello, The amount charged does not match my usage Please check."
+Q0124,C009,2025-07-12 14:00:00,,"Hello, Where is the tariff information? Please check."
+Q0371,C003,2025-07-14 10:00:00,B0027,Please explain the extra charge Please check.
+Q0239,C010,2025-07-14 23:00:00,B0104,"Hi team, I think I was charged twice Thank you."
+Q0551,C002,2025-07-15 06:00:00,,Please help. Download invoice gives an error
+Q0098,C010,2025-07-16 07:00:00,B0104,The invoice total seems incorrect
+Q0127,C006,2025-07-16 13:00:00,,Please help. Unable to download my invoice Kindly resolve this.
+Q0587,C008,2025-07-17 06:00:00,,Where is the tariff information?
+Q0292,C010,2025-07-17 13:00:00,,Supply is intermittent Please check.
+Q0517,C001,2025-07-17 20:00:00,,Please help. Please explain the payment options Thank you.
+Q0096,C002,2025-07-18 14:00:00,,"Hi team, The meter reading looks wrong Kindly resolve this."
+Q0425,C011,2025-07-18 17:00:00,,"Hello, The water pressure is very low Please check."
+Q0210,C011,2025-07-19 02:00:00,B0115,Please help. The invoice total seems incorrect Thank you.
+Q0153,C001,2025-07-19 23:00:00,,"Hi team, How can I update my contact details? Kindly resolve this."
+Q0556,C001,2025-07-20 22:00:00,,Please help. Supply is intermittent Please check.
+Q0297,C004,2025-07-21 02:00:00,,Please help. Water supply stopped this morning
+Q0130,C009,2025-07-21 19:00:00,B0093,"Hello, My bill is higher than expected Thank you."
+Q0372,C002,2025-07-22 07:00:00,,Please help. How do I change my account details? Thank you.
+Q0474,C006,2025-07-22 09:00:00,,"Hello, No water is available at our premises Kindly resolve this."
+Q0249,C008,2025-07-23 16:00:00,,"Hello, The portal will not load my bill Please check."
+Q0350,C012,2025-07-23 18:00:00,,"Hello, Unable to download my invoice Kindly resolve this."
+Q0526,C006,2025-07-24 03:00:00,B0060,Please help. The amount charged does not match my usage Thank you.
+Q0069,C009,2025-07-24 15:00:00,,"Hi team, No water is available at our premises Thank you."
+Q0324,C003,2025-07-24 17:00:00,,"Hello, Please explain the payment options"
+Q0113,C002,2025-07-25 01:00:00,,The water pressure is very low Kindly resolve this.
+Q0250,C012,2025-07-25 06:00:00,,"Hello, The meter reading looks wrong Kindly resolve this."
+Q0522,C010,2025-07-25 21:00:00,,Where can I find payment history? Thank you.
+Q0197,C003,2025-07-29 02:00:00,,The reading has not updated
+Q0569,C005,2025-07-29 13:00:00,,Please help. Where is the tariff information?
+Q0209,C004,2025-07-30 03:00:00,B0038,"Hi team, I think I was charged twice Kindly resolve this."
+Q0447,C004,2025-07-30 06:00:00,,"Hi team, How do I change my account details?"
+Q0204,C011,2025-07-30 09:00:00,,Supply is intermittent
+Q0286,C002,2025-07-31 00:00:00,,"Hi team, Please inspect the meter Please check."
+Q0062,C012,2025-08-02 00:00:00,,Please help. How can I update my contact details? Kindly resolve this.
+Q0326,C003,2025-08-02 23:00:00,,"Hello, No water is available at our premises Kindly resolve this."
+Q0126,C007,2025-08-03 13:00:00,,Please inspect the meter Thank you.
+Q0408,C003,2025-08-04 16:00:00,,How do I change my account details? Thank you.
+Q0444,C012,2025-08-04 20:00:00,,Please help. No water is available at our premises
+Q0152,C004,2025-08-05 14:00:00,,"Hi team, The portal will not load my bill Thank you."
+Q0521,C008,2025-08-06 01:00:00,,"Hi team, Unable to download my invoice Thank you."
+Q0145,C001,2025-08-06 04:00:00,B0006,Please help. The amount charged does not match my usage Thank you.
+Q0120,C005,2025-08-06 21:00:00,,How do I change my account details?
+Q0259,C001,2025-08-07 10:00:00,B0006,"Hello, The amount charged does not match my usage"
+Q0507,C011,2025-08-08 01:00:00,B0116,"Hi team, I think I was charged twice Please check."
+Q0064,C009,2025-08-08 02:00:00,,Please help. How can I update my contact details? Thank you.
+Q0529,C003,2025-08-08 13:00:00,,"Hi team, Please explain the payment options Thank you."
+Q0289,C007,2025-08-08 19:00:00,,The meter reading looks wrong Kindly resolve this.
+Q0150,C009,2025-08-08 21:00:00,,Please help. The portal will not load my bill Kindly resolve this.
+Q0117,C012,2025-08-09 01:00:00,,Please help. The reading has not updated Kindly resolve this.
+Q0495,C009,2025-08-09 02:00:00,,Download invoice gives an error Thank you.
+Q0277,C008,2025-08-09 18:00:00,,Please help. Water supply stopped this morning Thank you.
+Q0201,C003,2025-08-10 02:00:00,,"Hi team, My meter display is stuck"
+Q0374,C004,2025-08-10 10:00:00,,Please help. Please check the water connection Please check.
+Q0142,C009,2025-08-10 14:00:00,,"Hello, The portal will not load my bill Kindly resolve this."
+Q0383,C004,2025-08-10 20:00:00,B0039,"Hi team, My bill is higher than expected Kindly resolve this."
+Q0229,C010,2025-08-10 23:00:00,,"Hello, The billing PDF fails to open Thank you."
+Q0106,C004,2025-08-12 11:00:00,,"Hello, Download invoice gives an error Thank you."
+Q0564,C009,2025-08-12 20:00:00,,The invoice download button does not work Kindly resolve this.
+Q0097,C007,2025-08-13 04:00:00,,Download invoice gives an error Thank you.
+Q0557,C001,2025-08-13 09:00:00,,"Hi team, Supply is intermittent Thank you."
+Q0421,C002,2025-08-13 11:00:00,,"Hi team, Where is the tariff information? Thank you."
+Q0307,C007,2025-08-14 14:00:00,B0072,"Hi team, Please explain the extra charge Thank you."
+Q0304,C010,2025-08-15 01:00:00,,"Hi team, The portal will not load my bill Kindly resolve this."
+Q0588,C008,2025-08-15 17:00:00,B0083,"Hello, I think I was charged twice Kindly resolve this."
+Q0060,C010,2025-08-17 05:00:00,,Supply is intermittent Please check.
+Q0340,C006,2025-08-17 06:00:00,,Please check the water connection
+Q0139,C005,2025-08-18 04:00:00,,Please help. Download invoice gives an error Thank you.
+Q0561,C012,2025-08-18 13:00:00,,"Hi team, Please check the water connection Please check."
+Q0118,C002,2025-08-18 20:00:00,,Please help. Where is the tariff information? Kindly resolve this.
+Q0280,C012,2025-08-19 02:00:00,B0127,The amount charged does not match my usage Thank you.
+Q0182,C011,2025-08-19 12:00:00,,"Hello, Please inspect the meter Kindly resolve this."
+Q0494,C006,2025-08-20 16:00:00,,"Hi team, No water is available at our premises Thank you."
+Q0149,C005,2025-08-21 08:00:00,B0050,The amount charged does not match my usage Kindly resolve this.
+Q0392,C012,2025-08-21 18:00:00,,Please help. Unable to download my invoice Thank you.
+Q0427,C009,2025-08-21 20:00:00,,The billing PDF fails to open Thank you.
+Q0244,C005,2025-08-22 20:00:00,,No water is available at our premises Kindly resolve this.
+Q0490,C005,2025-08-23 00:00:00,,Please help. Please check the water connection
+Q0267,C009,2025-08-23 17:00:00,,"Hi team, Where can I find payment history? Kindly resolve this."
+Q0407,C006,2025-08-23 17:00:00,B0061,The amount charged does not match my usage
+Q0598,C002,2025-08-24 00:00:00,,No water is available at our premises
+Q0578,C005,2025-08-24 03:00:00,,"Hi team, The billing PDF fails to open Kindly resolve this."
+Q0245,C007,2025-08-24 04:00:00,,How do I change my account details?
+Q0040,C006,2025-08-24 16:00:00,B0061,"Hi team, My bill is higher than expected"
+Q0222,C005,2025-08-24 19:00:00,,"Hi team, Water supply stopped this morning Thank you."
+Q0404,C008,2025-08-25 09:00:00,B0083,The invoice total seems incorrect Please check.
+Q0576,C012,2025-08-26 01:00:00,,Unable to download my invoice Please check.
+Q0563,C008,2025-08-27 15:00:00,B0083,"Hello, Please explain the extra charge Thank you."
+Q0115,C008,2025-08-27 16:00:00,,Unable to download my invoice Thank you.
+Q0442,C007,2025-08-28 04:00:00,,No water is available at our premises Kindly resolve this.
+Q0562,C006,2025-08-28 05:00:00,B0061,The amount charged does not match my usage
+Q0188,C004,2025-08-28 05:00:00,,"Hi team, The portal will not load my bill Thank you."
+Q0295,C009,2025-08-28 09:00:00,,"Hello, Please check the water connection Please check."
+Q0520,C008,2025-08-30 19:00:00,,Please check the water connection Please check.
+Q0454,C005,2025-08-30 23:00:00,,"Hello, The invoice download button does not work"
+Q0452,C008,2025-08-31 07:00:00,,"Hello, Please check the water connection Kindly resolve this."
+Q0112,C012,2025-09-01 01:00:00,,"Hello, The meter reading looks wrong Please check."
+Q0263,C005,2025-09-01 15:00:00,,How can I update my contact details? Thank you.
+Q0205,C004,2025-09-01 16:00:00,B0040,My bill is higher than expected Thank you.
+Q0055,C005,2025-09-01 21:00:00,,"Hi team, My meter display is stuck Please check."
+Q0600,C007,2025-09-03 05:00:00,,"Hello, How can I update my contact details? Thank you."
+Q0553,C010,2025-09-03 11:00:00,B0106,Please explain the extra charge Please check.
+Q0446,C008,2025-09-04 00:00:00,B0084,I think I was charged twice Please check.
+Q0140,C009,2025-09-04 19:00:00,B0095,"Hi team, The amount charged does not match my usage Kindly resolve this."
+Q0506,C003,2025-09-04 22:00:00,,Where is the tariff information?
+Q0051,C009,2025-09-05 13:00:00,,Please help. The invoice download button does not work Kindly resolve this.
+Q0389,C012,2025-09-05 16:00:00,B0128,Please help. The invoice total seems incorrect Kindly resolve this.
+Q0265,C008,2025-09-06 00:00:00,B0084,Please explain the extra charge Please check.
+Q0512,C006,2025-09-07 00:00:00,,Please help. The meter reading looks wrong
+Q0437,C011,2025-09-07 00:00:00,,"Hello, Where can I find payment history? Thank you."
+Q0471,C006,2025-09-07 19:00:00,,"Hello, Please explain the payment options Thank you."
+Q0344,C008,2025-09-08 08:00:00,,Please help. Meter value seems inaccurate
+Q0314,C009,2025-09-08 15:00:00,,"Hi team, The water pressure is very low Kindly resolve this."
+Q0243,C008,2025-09-09 09:00:00,,"Hello, My meter display is stuck Kindly resolve this."
+Q0146,C005,2025-09-09 11:00:00,,The invoice download button does not work Please check.
+Q0595,C007,2025-09-10 06:00:00,,The portal will not load my bill Kindly resolve this.
+Q0136,C003,2025-09-10 10:00:00,,My meter display is stuck Please check.
+Q0315,C004,2025-09-10 22:00:00,,"Hello, My meter display is stuck Kindly resolve this."
+Q0187,C011,2025-09-11 06:00:00,,Please help. No water is available at our premises Thank you.
+Q0215,C010,2025-09-11 12:00:00,,Please help. The meter reading looks wrong
+Q0063,C008,2025-09-11 16:00:00,B0084,"Hi team, The invoice total seems incorrect"
+Q0501,C008,2025-09-11 17:00:00,,My meter display is stuck Please check.
+Q0577,C001,2025-09-11 21:00:00,,No water is available at our premises Kindly resolve this.
+Q0399,C009,2025-09-12 06:00:00,,Please help. Please explain the payment options Please check.
+Q0571,C010,2025-09-12 11:00:00,,Please check the water connection Thank you.
+Q0357,C011,2025-09-12 15:00:00,,"Hello, The invoice download button does not work"
+Q0237,C005,2025-09-14 15:00:00,,The reading has not updated Kindly resolve this.
+Q0547,C011,2025-09-14 15:00:00,,Please help. How can I update my contact details? Thank you.
+Q0160,C003,2025-09-15 20:00:00,B0029,"Hi team, Please explain the extra charge Thank you."
+Q0549,C002,2025-09-16 01:00:00,,Please help. Where can I find payment history? Kindly resolve this.
+Q0435,C008,2025-09-16 11:00:00,,Where is the tariff information? Please check.
+Q0238,C007,2025-09-16 17:00:00,,Please help. Download invoice gives an error Kindly resolve this.
+Q0376,C003,2025-09-17 07:00:00,,Please help. The meter reading looks wrong
+Q0233,C002,2025-09-18 04:00:00,,"Hello, Meter value seems inaccurate"
+Q0281,C001,2025-09-18 05:00:00,,"Hi team, Download invoice gives an error Thank you."
+Q0288,C001,2025-09-18 10:00:00,,"Hi team, No water is available at our premises Thank you."
+Q0217,C011,2025-09-18 16:00:00,,"Hello, Download invoice gives an error Kindly resolve this."
+Q0519,C001,2025-09-18 17:00:00,,Please check the water connection
+Q0378,C006,2025-09-21 00:00:00,,Please help. No water is available at our premises Kindly resolve this.
+Q0574,C003,2025-09-21 10:00:00,,Please help. Where can I find payment history? Please check.
+Q0560,C007,2025-09-21 14:00:00,,"Hello, Please check the water connection Please check."
+Q0094,C012,2025-09-21 18:00:00,,Where is the tariff information? Thank you.
+Q0483,C009,2025-09-22 07:00:00,B0095,My bill is higher than expected Thank you.
+Q0394,C006,2025-09-22 15:00:00,B0062,The invoice total seems incorrect Please check.
+Q0253,C011,2025-09-23 02:00:00,,Water supply stopped this morning Please check.
+Q0172,C009,2025-09-24 20:00:00,B0095,"Hello, The amount charged does not match my usage Kindly resolve this."
+Q0589,C011,2025-09-25 14:00:00,B0117,Please help. The amount charged does not match my usage Kindly resolve this.
+Q0148,C006,2025-09-28 09:00:00,,The water pressure is very low Kindly resolve this.
+Q0597,C003,2025-09-29 15:00:00,,Please help. The meter reading looks wrong
+Q0168,C008,2025-10-01 03:00:00,,"Hello, Please explain the payment options"
+Q0310,C006,2025-10-02 14:00:00,,Please help. Supply is intermittent Please check.
+Q0402,C009,2025-10-03 01:00:00,,Please inspect the meter
+Q0041,C003,2025-10-03 23:00:00,B0030,Please help. My bill is higher than expected
+Q0125,C003,2025-10-04 00:00:00,B0030,"Hi team, The invoice total seems incorrect"
+Q0325,C007,2025-10-04 12:00:00,,How can I update my contact details? Please check.
+Q0476,C003,2025-10-05 03:00:00,,Meter value seems inaccurate Thank you.
+Q0343,C004,2025-10-05 14:00:00,,"Hello, The water pressure is very low"
+Q0441,C010,2025-10-05 19:00:00,,Please help. How can I update my contact details?
+Q0230,C002,2025-10-06 14:00:00,,Please help. How do I change my account details? Kindly resolve this.
+Q0306,C007,2025-10-06 16:00:00,,"Hello, Where can I find payment history? Kindly resolve this."
+Q0268,C004,2025-10-07 07:00:00,,"Hello, My meter display is stuck"
+Q0072,C006,2025-10-07 16:00:00,B0063,"Hi team, The invoice total seems incorrect Please check."
+Q0067,C001,2025-10-07 21:00:00,,"Hi team, Water supply stopped this morning Kindly resolve this."
+Q0083,C006,2025-10-08 02:00:00,,Please help. Where can I find payment history? Please check.
+Q0570,C005,2025-10-09 00:00:00,,"Hi team, My meter display is stuck Please check."
+Q0264,C005,2025-10-09 09:00:00,B0052,The amount charged does not match my usage Thank you.
+Q0123,C001,2025-10-10 14:00:00,,Please help. Meter value seems inaccurate
+Q0456,C007,2025-10-11 03:00:00,,The meter reading looks wrong Thank you.
+Q0119,C004,2025-10-11 10:00:00,,Supply is intermittent Please check.
+Q0445,C003,2025-10-11 14:00:00,,"Hi team, The water pressure is very low Kindly resolve this."
+Q0213,C002,2025-10-11 15:00:00,,"Hi team, Where can I find payment history? Thank you."
+Q0541,C002,2025-10-11 21:00:00,,Supply is intermittent Kindly resolve this.
+Q0216,C005,2025-10-12 04:00:00,,"Hi team, The meter reading looks wrong"
+Q0056,C006,2025-10-12 12:00:00,,My meter display is stuck Kindly resolve this.
+Q0077,C002,2025-10-12 16:00:00,,Meter value seems inaccurate Kindly resolve this.
+Q0489,C011,2025-10-12 18:00:00,,"Hi team, Where can I find payment history?"
+Q0085,C007,2025-10-12 21:00:00,,"Hello, The invoice download button does not work Thank you."
+Q0074,C010,2025-10-12 21:00:00,,"Hi team, Please explain the payment options Please check."
+Q0261,C011,2025-10-13 09:00:00,,Please help. My meter display is stuck Please check.
+Q0203,C003,2025-10-14 15:00:00,,"Hello, Please inspect the meter"
+Q0305,C004,2025-10-15 03:00:00,,Meter value seems inaccurate Please check.
+Q0100,C007,2025-10-16 07:00:00,,The invoice download button does not work Kindly resolve this.
+Q0527,C011,2025-10-16 15:00:00,B0118,"Hello, The amount charged does not match my usage Thank you."
+Q0368,C001,2025-10-17 11:00:00,B0008,"Hello, My bill is higher than expected Kindly resolve this."
+Q0385,C007,2025-10-19 00:00:00,,"Hi team, Unable to download my invoice Thank you."
+Q0345,C005,2025-10-19 11:00:00,B0052,My bill is higher than expected
+Q0473,C009,2025-10-19 15:00:00,B0096,"Hi team, My bill is higher than expected Please check."
+Q0331,C004,2025-10-20 12:00:00,,"Hi team, Meter value seems inaccurate Thank you."
+Q0475,C008,2025-10-20 14:00:00,,Please help. Please check the water connection
+Q0482,C001,2025-10-21 06:00:00,,Please check the water connection Kindly resolve this.
+Q0302,C004,2025-10-21 08:00:00,B0041,"Hello, The amount charged does not match my usage Kindly resolve this."
+Q0492,C002,2025-10-21 21:00:00,B0019,"Hello, The amount charged does not match my usage Kindly resolve this."
+Q0450,C004,2025-10-22 18:00:00,,"Hello, Unable to download my invoice Kindly resolve this."
+Q0477,C009,2025-10-22 18:00:00,,Where is the tariff information? Thank you.
+Q0592,C009,2025-10-23 02:00:00,,"Hi team, My meter display is stuck"
+Q0255,C002,2025-10-23 10:00:00,,"Hi team, Where is the tariff information? Thank you."
+Q0380,C004,2025-10-23 12:00:00,,Please help. The reading has not updated Kindly resolve this.
+Q0174,C007,2025-10-24 05:00:00,,Water supply stopped this morning Kindly resolve this.
+Q0488,C008,2025-10-24 08:00:00,,"Hi team, Download invoice gives an error Please check."
+Q0451,C012,2025-10-25 01:00:00,,"Hi team, The portal will not load my bill Please check."
+Q0359,C011,2025-10-25 02:00:00,B0118,I think I was charged twice Please check.
+Q0191,C012,2025-10-25 12:00:00,,No water is available at our premises
+Q0545,C006,2025-10-26 02:00:00,,Please help. The meter reading looks wrong
+Q0053,C009,2025-10-26 22:00:00,,Meter value seems inaccurate Please check.
+Q0110,C005,2025-10-27 09:00:00,,Please help. Download invoice gives an error Please check.
+Q0460,C010,2025-10-27 23:00:00,,"Hello, Water supply stopped this morning Please check."
+Q0405,C002,2025-10-28 21:00:00,,"Hi team, The invoice download button does not work Please check."
+Q0419,C007,2025-10-29 03:00:00,B0074,The amount charged does not match my usage Thank you.
+Q0396,C011,2025-10-29 07:00:00,,Please help. How can I update my contact details? Kindly resolve this.
+Q0044,C007,2025-10-29 13:00:00,,"Hello, How can I update my contact details?"
+Q0075,C007,2025-10-30 08:00:00,,"Hello, My meter display is stuck"
+Q0434,C007,2025-10-30 16:00:00,,Please help. Please inspect the meter Kindly resolve this.
+Q0327,C001,2025-10-30 17:00:00,,The portal will not load my bill Thank you.
+Q0285,C006,2025-10-31 03:00:00,B0063,Please help. My bill is higher than expected Kindly resolve this.
+Q0515,C010,2025-10-31 05:00:00,,"Hello, Meter value seems inaccurate Kindly resolve this."
+Q0377,C001,2025-10-31 08:00:00,,"Hi team, How do I change my account details? Please check."
+Q0531,C010,2025-10-31 12:00:00,,"Hello, My meter display is stuck"
+Q0546,C009,2025-10-31 15:00:00,,Please help. Where can I find payment history? Kindly resolve this.
+Q0367,C001,2025-11-01 03:00:00,,"Hi team, Where is the tariff information?"
+Q0448,C009,2025-11-01 03:00:00,,"Hi team, Please explain the payment options Thank you."
+Q0132,C008,2025-11-01 07:00:00,,"Hi team, How can I update my contact details? Please check."
+Q0457,C004,2025-11-01 13:00:00,B0042,"Hello, My bill is higher than expected Please check."
+Q0375,C010,2025-11-02 10:00:00,,"Hello, The reading has not updated"
+Q0579,C006,2025-11-03 04:00:00,,"Hi team, My meter display is stuck"
+Q0440,C010,2025-11-03 05:00:00,,Please help. Meter value seems inaccurate
+Q0154,C008,2025-11-03 14:00:00,,Please help. No water is available at our premises Kindly resolve this.
+Q0311,C005,2025-11-03 14:00:00,,Please help. Please inspect the meter Thank you.
+Q0258,C009,2025-11-05 20:00:00,,"Hello, Please explain the payment options Kindly resolve this."
+Q0156,C012,2025-11-07 08:00:00,,"Hi team, Download invoice gives an error Please check."
+Q0479,C008,2025-11-07 14:00:00,,"Hello, The portal will not load my bill Please check."
+Q0218,C002,2025-11-08 17:00:00,,Please inspect the meter Kindly resolve this.
+Q0282,C003,2025-11-09 03:00:00,,"Hi team, Please inspect the meter Please check."
+Q0538,C004,2025-11-09 08:00:00,B0042,The amount charged does not match my usage
+Q0043,C012,2025-11-09 10:00:00,,"Hi team, The reading has not updated Thank you."
+Q0462,C002,2025-11-09 18:00:00,,"Hello, The invoice download button does not work Please check."
+Q0360,C011,2025-11-09 23:00:00,,"Hello, Please check the water connection"
+Q0472,C007,2025-11-10 17:00:00,,"Hello, Please explain the payment options Please check."
+Q0555,C010,2025-11-10 17:00:00,,Please help. Unable to download my invoice Thank you.
+Q0273,C002,2025-11-11 07:00:00,,"Hello, How can I update my contact details? Kindly resolve this."
+Q0428,C002,2025-11-11 13:00:00,,"Hello, The invoice download button does not work"
+Q0006,C010,2025-11-12 00:14:00,,"Hi team, The portal will not load my bill"
+Q0022,C002,2025-11-12 00:25:00,,Please help. Download invoice gives an error
+Q0031,C011,2025-11-12 00:25:00,,Download invoice gives an error Please check.
+Q0024,C010,2025-11-12 00:36:00,,Download invoice gives an error Kindly resolve this.
+Q0013,C007,2025-11-12 01:04:00,,"Hello, Unable to download my invoice Thank you."
+Q0018,C002,2025-11-12 01:37:00,,Please help. The portal will not load my bill
+Q0014,C011,2025-11-12 02:10:00,,Please help. Download invoice gives an error Thank you.
+Q0007,C004,2025-11-12 02:36:00,,"Hi team, Download invoice gives an error"
+Q0025,C006,2025-11-12 02:58:00,,Please help. The billing PDF fails to open
+Q0049,C010,2025-11-12 03:00:00,,Where is the tariff information? Thank you.
+Q0026,C004,2025-11-12 03:10:00,,"Hi team, The billing PDF fails to open Kindly resolve this."
+Q0021,C006,2025-11-12 03:27:00,,The portal will not load my bill
+Q0028,C007,2025-11-12 03:33:00,,Please help. Download invoice gives an error
+Q0017,C005,2025-11-12 06:17:00,,Please help. The invoice download button does not work Thank you.
+Q0027,C007,2025-11-12 06:52:00,,Please help. The portal will not load my bill Please check.
+Q0011,C012,2025-11-12 07:36:00,,Please help. Unable to download my invoice Kindly resolve this.
+Q0001,C006,2025-11-12 08:19:00,,"Hi team, Download invoice gives an error Please check."
+Q0016,C008,2025-11-12 09:50:00,,Please help. Unable to download my invoice
+Q0002,C012,2025-11-12 10:02:00,,"Hello, The billing PDF fails to open Thank you."
+Q0029,C009,2025-11-12 10:03:00,,Please help. The invoice download button does not work
+Q0035,C004,2025-11-12 10:53:00,,The billing PDF fails to open Please check.
+Q0032,C010,2025-11-12 11:06:00,,"Hello, Unable to download my invoice Kindly resolve this."
+Q0003,C004,2025-11-12 11:40:00,,"Hello, Download invoice gives an error Please check."
+Q0015,C002,2025-11-12 12:27:00,,"Hello, The billing PDF fails to open"
+Q0005,C007,2025-11-12 12:29:00,,"Hello, The portal will not load my bill Please check."
+Q0004,C007,2025-11-12 13:00:00,,Please help. The billing PDF fails to open Please check.
+Q0010,C007,2025-11-12 13:07:00,,"Hello, Unable to download my invoice Thank you."
+Q0019,C005,2025-11-12 14:23:00,,Please help. Download invoice gives an error
+Q0023,C012,2025-11-12 16:39:00,,"Hi team, Download invoice gives an error Please check."
+Q0008,C008,2025-11-12 17:31:00,,Please help. Download invoice gives an error Thank you.
+Q0030,C012,2025-11-12 17:43:00,,"Hello, The portal will not load my bill Please check."
+Q0279,C010,2025-11-12 19:00:00,B0108,"Hi team, I think I was charged twice Please check."
+Q0036,C009,2025-11-12 20:10:00,,Please help. The portal will not load my bill
+Q0033,C012,2025-11-12 20:49:00,,"Hi team, Download invoice gives an error Please check."
+Q0012,C007,2025-11-12 21:43:00,,Please help. Unable to download my invoice Thank you.
+Q0009,C008,2025-11-12 21:59:00,,The portal will not load my bill
+Q0034,C005,2025-11-12 22:14:00,,The billing PDF fails to open Kindly resolve this.
+Q0020,C004,2025-11-12 23:57:00,,"Hello, Download invoice gives an error Thank you."
+Q0133,C004,2025-11-13 22:00:00,,Please help. The meter reading looks wrong Thank you.
+Q0095,C010,2025-11-14 21:00:00,,"Hello, The portal will not load my bill"
+Q0080,C006,2025-11-14 23:00:00,,"Hello, How can I update my contact details? Thank you."
+Q0309,C004,2025-11-15 06:00:00,,Please help. Where can I find payment history? Kindly resolve this.
+Q0227,C011,2025-11-15 07:00:00,,"Hi team, Where can I find payment history? Kindly resolve this."
+Q0195,C008,2025-11-16 16:00:00,B0086,Please help. The amount charged does not match my usage
+Q0347,C012,2025-11-17 05:00:00,B0130,The invoice total seems incorrect Please check.
+Q0058,C010,2025-11-17 09:00:00,,"Hello, The water pressure is very low Kindly resolve this."
+Q0090,C010,2025-11-17 10:00:00,,The invoice download button does not work Thank you.
+Q0514,C010,2025-11-18 10:00:00,,Please help. Meter value seems inaccurate Thank you.
+Q0429,C004,2025-11-19 06:00:00,,Please help. Please inspect the meter
+Q0240,C007,2025-11-19 12:00:00,,The invoice download button does not work
+Q0089,C003,2025-11-20 05:00:00,B0031,"Hello, The amount charged does not match my usage"
+Q0528,C005,2025-11-21 09:00:00,B0053,"Hi team, The invoice total seems incorrect Please check."
+Q0591,C007,2025-11-22 14:00:00,,Please help. The water pressure is very low Please check.
+Q0417,C009,2025-11-22 14:00:00,,Please help. The water pressure is very low Please check.
+Q0322,C004,2025-11-24 14:00:00,,"Hi team, Where is the tariff information?"
+Q0081,C002,2025-11-24 15:00:00,,"Hello, The invoice download button does not work Kindly resolve this."
+Q0151,C012,2025-11-24 23:00:00,,"Hi team, Supply is intermittent Thank you."
+Q0401,C003,2025-11-25 15:00:00,,The portal will not load my bill Please check.
+Q0141,C012,2025-11-25 15:00:00,,"Hello, Please inspect the meter Please check."
+Q0037,C006,2025-11-25 18:00:00,B0064,"Hello, Please explain the extra charge"
+Q0180,C012,2025-11-27 13:00:00,,"Hi team, Please explain the payment options Kindly resolve this."
+Q0045,C003,2025-11-28 01:00:00,,"Hi team, My meter display is stuck Kindly resolve this."
+Q0196,C006,2025-11-30 17:00:00,,Please help. Unable to download my invoice Please check.
+Q0469,C007,2025-12-01 15:00:00,,Meter value seems inaccurate Thank you.
+Q0170,C009,2025-12-02 04:00:00,,"Hello, The reading has not updated Please check."
+Q0449,C006,2025-12-02 10:00:00,,Supply is intermittent Thank you.
+Q0332,C012,2025-12-03 06:00:00,,"Hello, How do I change my account details? Please check."
+Q0415,C004,2025-12-04 22:00:00,B0043,My bill is higher than expected Thank you.
+Q0301,C003,2025-12-05 10:00:00,,Please help. The invoice download button does not work Please check.
+Q0108,C002,2025-12-05 14:00:00,,Please help. Water supply stopped this morning
+Q0202,C011,2025-12-05 17:00:00,,"Hello, Supply is intermittent"
+Q0303,C009,2025-12-05 19:00:00,,Please help. Where can I find payment history? Kindly resolve this.
+Q0039,C008,2025-12-06 01:00:00,,How can I update my contact details? Please check.
+Q0276,C001,2025-12-06 02:00:00,,Please help. The billing PDF fails to open Please check.
+Q0335,C004,2025-12-06 05:00:00,B0043,"Hello, My bill is higher than expected Kindly resolve this."
+Q0348,C003,2025-12-06 20:00:00,,Please help. Please inspect the meter Thank you.
+Q0525,C004,2025-12-06 20:00:00,,"Hi team, The billing PDF fails to open Please check."
+Q0235,C012,2025-12-07 11:00:00,,Where is the tariff information?
+Q0070,C007,2025-12-07 13:00:00,,The billing PDF fails to open Kindly resolve this.
+Q0131,C012,2025-12-07 15:00:00,,How do I change my account details? Thank you.
+Q0073,C003,2025-12-08 00:00:00,,"Hi team, Download invoice gives an error Please check."
+Q0373,C010,2025-12-09 00:00:00,B0109,"Hello, I think I was charged twice Please check."
+Q0047,C011,2025-12-09 07:00:00,,Water supply stopped this morning Thank you.
+Q0558,C012,2025-12-10 12:00:00,,"Hi team, No water is available at our premises Kindly resolve this."
+Q0503,C005,2025-12-10 13:00:00,,"Hi team, Please inspect the meter Please check."
+Q0353,C005,2025-12-10 20:00:00,,"Hi team, The billing PDF fails to open Please check."
+Q0163,C010,2025-12-11 01:00:00,,"Hi team, Download invoice gives an error Thank you."
+Q0432,C002,2025-12-11 11:00:00,B0021,My bill is higher than expected Kindly resolve this.
+Q0524,C012,2025-12-12 01:00:00,,"Hello, How can I update my contact details?"
+Q0400,C002,2025-12-12 02:00:00,,The reading has not updated
+Q0443,C004,2025-12-12 15:00:00,,Please check the water connection Please check.
+Q0416,C009,2025-12-12 16:00:00,B0098,Please explain the extra charge Thank you.
+Q0192,C009,2025-12-13 00:00:00,,"Hello, How can I update my contact details?"
+Q0323,C008,2025-12-13 03:00:00,B0087,The invoice total seems incorrect Please check.
+Q0543,C005,2025-12-13 06:00:00,,"Hi team, The billing PDF fails to open Please check."
+Q0403,C007,2025-12-13 15:00:00,,"Hello, No water is available at our premises Kindly resolve this."
+Q0257,C003,2025-12-14 00:00:00,,"Hello, The reading has not updated"
+Q0231,C001,2025-12-14 10:00:00,B0010,"Hello, The invoice total seems incorrect Kindly resolve this."
+Q0321,C001,2025-12-15 10:00:00,B0010,"Hello, Please explain the extra charge Kindly resolve this."
+Q0109,C002,2025-12-16 01:00:00,,"Hi team, My meter display is stuck Please check."
+Q0046,C004,2025-12-16 08:00:00,,Water supply stopped this morning Please check.
+Q0078,C005,2025-12-16 09:00:00,,"Hi team, Please explain the payment options Please check."
+Q0349,C006,2025-12-18 10:00:00,,"Hi team, How can I update my contact details?"
+Q0274,C002,2025-12-19 16:00:00,,Please help. My meter display is stuck
+Q0486,C005,2025-12-19 20:00:00,,"Hi team, Please inspect the meter Please check."
+Q0059,C006,2025-12-19 21:00:00,,Please explain the payment options Thank you.
+Q0406,C012,2025-12-20 01:00:00,,"Hello, The water pressure is very low"
+Q0076,C002,2025-12-20 03:00:00,B0021,"Hi team, I think I was charged twice Please check."
+Q0397,C007,2025-12-20 10:00:00,,Where can I find payment history?
+Q0308,C005,2025-12-20 12:00:00,,The billing PDF fails to open Thank you.
+Q0093,C004,2025-12-20 17:00:00,,Please inspect the meter
+Q0179,C011,2025-12-20 17:00:00,,"Hello, Unable to download my invoice Please check."
+Q0158,C011,2025-12-20 18:00:00,,Please help. Please check the water connection Please check.
+Q0212,C011,2025-12-22 06:00:00,,The portal will not load my bill Please check.
+Q0384,C011,2025-12-22 08:00:00,,Please help. My meter display is stuck Kindly resolve this.
+Q0498,C005,2025-12-22 16:00:00,B0054,Please explain the extra charge
+Q0386,C003,2025-12-23 00:00:00,,How do I change my account details? Kindly resolve this.
+Q0536,C002,2025-12-23 05:00:00,,"Hello, Water supply stopped this morning Thank you."
+Q0510,C001,2025-12-24 10:00:00,,Please check the water connection Kindly resolve this.
+Q0565,C002,2025-12-24 12:00:00,B0021,Please help. I think I was charged twice
+Q0484,C012,2025-12-25 14:00:00,,Please help. Please inspect the meter
+Q0181,C005,2025-12-26 00:00:00,,"Hello, Please inspect the meter"
+Q0183,C003,2025-12-27 02:00:00,,"Hi team, The billing PDF fails to open Kindly resolve this."
+Q0511,C001,2025-12-27 06:00:00,,The portal will not load my bill Kindly resolve this.
+Q0290,C008,2025-12-27 18:00:00,,Please help. How can I update my contact details? Please check.
+Q0242,C010,2025-12-28 08:00:00,,Please help. Meter value seems inaccurate Thank you.
+Q0393,C011,2025-12-28 10:00:00,,The reading has not updated Please check.
+Q0418,C003,2025-12-28 16:00:00,B0032,"Hello, I think I was charged twice Please check."
+Q0410,C011,2025-12-29 04:00:00,,"Hello, Please explain the payment options Please check."
+Q0387,C008,2025-12-29 15:00:00,B0087,Please help. I think I was charged twice Please check.
+Q0480,C008,2025-12-30 08:00:00,,The water pressure is very low
+Q0137,C009,2025-12-30 15:00:00,,No water is available at our premises
+Q0066,C012,2025-12-30 23:00:00,,The portal will not load my bill Please check.
+Q0313,C003,2025-12-31 00:00:00,,Download invoice gives an error Please check.
+Q0559,C002,2025-12-31 14:00:00,,"Hello, The invoice download button does not work Kindly resolve this."

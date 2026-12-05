@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+  <Dialog id="newDialog" title="Log a new complaint" contentWidth="40rem">
+    <VBox class="sapUiSmallMargin">
+      <Text text="Use this when a customer calls or emails. Type what they said – the system will choose the team and check whether other customers are reporting the same problem."/>
+      <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" columnsL="1" columnsM="1">
+        <Label text="Customer"/>
+        <Select id="newCustomer" selectedKey="{nc>/customer_id}" items="{nc>/customers}" width="100%">
+          <core:Item key="{nc>customer_id}" text="{nc>customer_id} – {nc>customer_type}"/>
+        </Select>
+        <Label text="Bill number (optional)"/>
+        <Input value="{nc>/bill_id}" placeholder="Only if it's about a specific bill, e.g. B0023"/>
+        <Label text="What did they say?" required="true"/>
+        <TextArea id="newText" value="{nc>/text}" valueLiveUpdate="true" rows="3" width="100%" placeholder="e.g. I can't download my invoice from the portal"/>
+      </f:SimpleForm>
+      <MessageStrip text="{nc>/result}" type="{nc>/resultType}" showIcon="true" visible="{= !!${nc>/result} }"/>
+    </VBox>
+    <buttons>
+      <Button id="newSubmit" text="Submit complaint" type="Emphasized" press=".onNewSubmit"/>
+      <Button text="Close" press=".onCloseDialog"/>
+    </buttons>
+  </Dialog>
+</core:FragmentDefinition>

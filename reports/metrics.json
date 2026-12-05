@@ -1,0 +1,400 @@
+{
+  "model_version": "2025.12-v1",
+  "splits": {
+    "train_end": "2025-08-31 23:59:59",
+    "valid_end": "2025-10-31 23:59:59",
+    "complaint_train_end": "2025-09-30 23:59:59"
+  },
+  "data_quality": {
+    "raw_rows": 105150,
+    "exact_duplicates_removed": 30,
+    "conflicting_quarantined": 0,
+    "invalid_customer_rows": 0,
+    "missing_readings": 216,
+    "negative_usage_flags": 0,
+    "missing_interval_flags": 0,
+    "clean_rows": 105120
+  },
+  "eda": {
+    "raw_meter_records": 105150,
+    "duplicate_rows": 30,
+    "missing_readings": 216,
+    "cleaning": {
+      "raw_rows": 105150,
+      "exact_duplicates_removed": 30,
+      "conflicting_quarantined": 0,
+      "invalid_customer_rows": 0,
+      "missing_readings": 216,
+      "negative_usage_flags": 0,
+      "missing_interval_flags": 0,
+      "clean_rows": 105120
+    },
+    "hourly_event_labels": {
+      "normal": 102816,
+      "simulated_leak": 2160,
+      "spike": 144
+    },
+    "draft_billing_errors": {
+      "normal": 115,
+      "overcharge": 7,
+      "incorrect_usage": 5,
+      "undercharge": 3,
+      "duplicate_fixed_charge": 2
+    },
+    "complaint_categories": {
+      "portal": 138,
+      "general": 119,
+      "supply": 115,
+      "billing": 114,
+      "meter": 114
+    },
+    "customers_by_type": {
+      "Hotel": 3,
+      "Office": 3,
+      "Restaurant": 3,
+      "Hospital": 3
+    },
+    "bills": 132,
+    "complaints": 600,
+    "known_incidents": {
+      "INC-PORTAL-01": {
+        "tickets": 36,
+        "days": [
+          "2025-11-12"
+        ]
+      }
+    },
+    "figures": [
+      "bill_differences.png",
+      "c002_labelled_events.png",
+      "complaints_by_category_hour.png",
+      "daily_usage_trend.png",
+      "hourly_usage_by_type.png",
+      "incident_spike.png"
+    ]
+  },
+  "billing": {
+    "drafts": 132,
+    "labelled_errors": 17,
+    "held": 17,
+    "draft_error_detection_rate": 1.0,
+    "false_holds": 0,
+    "error_type_accuracy_on_errors": 1.0,
+    "expected_amount_matches_label": 132,
+    "consumption_risk_flags": 2,
+    "confusion": {
+      "duplicate_fixed_charge": {
+        "duplicate_fixed_charge": 2,
+        "incorrect_usage": 0,
+        "normal": 0,
+        "overcharge": 0,
+        "undercharge": 0
+      },
+      "incorrect_usage": {
+        "duplicate_fixed_charge": 0,
+        "incorrect_usage": 5,
+        "normal": 0,
+        "overcharge": 0,
+        "undercharge": 0
+      },
+      "normal": {
+        "duplicate_fixed_charge": 0,
+        "incorrect_usage": 0,
+        "normal": 115,
+        "overcharge": 0,
+        "undercharge": 0
+      },
+      "overcharge": {
+        "duplicate_fixed_charge": 0,
+        "incorrect_usage": 0,
+        "normal": 0,
+        "overcharge": 7,
+        "undercharge": 0
+      },
+      "undercharge": {
+        "duplicate_fixed_charge": 0,
+        "incorrect_usage": 0,
+        "normal": 0,
+        "overcharge": 0,
+        "undercharge": 3
+      }
+    }
+  },
+  "consumption_risk": {
+    "thresholds": {
+      "spike_z": 4,
+      "sustained_z": 1.0,
+      "if_percentile": 0.999
+    },
+    "validation": {
+      "hourly_precision": 0.9969,
+      "hourly_recall": 0.9065,
+      "hourly_f1": 0.9496,
+      "tp": 320,
+      "fp": 1,
+      "fn": 33,
+      "event_recall": 0.9737,
+      "alert_episodes": 39,
+      "false_alert_episodes": 0,
+      "false_alerts_per_customer_day": 0.0,
+      "per_event_type": {
+        "spike": {
+          "hourly_recall": 0.9655,
+          "events_detected": 28,
+          "events_total": 29
+        },
+        "simulated_leak": {
+          "hourly_recall": 0.9012,
+          "events_detected": 9,
+          "events_total": 9
+        }
+      }
+    },
+    "test": {
+      "hourly_precision": 1.0,
+      "hourly_recall": 0.8403,
+      "hourly_f1": 0.9132,
+      "tp": 321,
+      "fp": 0,
+      "fn": 61,
+      "event_recall": 0.9697,
+      "alert_episodes": 35,
+      "false_alert_episodes": 0,
+      "false_alerts_per_customer_day": 0.0,
+      "per_event_type": {
+        "spike": {
+          "hourly_recall": 0.9565,
+          "events_detected": 22,
+          "events_total": 23
+        },
+        "simulated_leak": {
+          "hourly_recall": 0.8329,
+          "events_detected": 10,
+          "events_total": 10
+        }
+      }
+    }
+  },
+  "complaints": {
+    "classification_test": {
+      "macro_f1": 1.0,
+      "accuracy": 1.0,
+      "per_class": {
+        "billing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 34.0
+        },
+        "general": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 41.0
+        },
+        "meter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 48.0
+        },
+        "portal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 72.0
+        },
+        "supply": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 31.0
+        }
+      },
+      "routing_accuracy": 1.0,
+      "manual_triage_rate": 0.0,
+      "train_size": 374,
+      "test_size": 226
+    },
+    "grouping": {
+      "pairwise_precision": 0.9459,
+      "pairwise_recall": 1.0,
+      "pairwise_f1": 0.9722,
+      "predicted_groups": 1,
+      "true_groups": 1,
+      "similarity_threshold": 0.6,
+      "window_hours": 24.0,
+      "min_group_size": 5,
+      "threshold_curve": [
+        {
+          "threshold": 0.2,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.25,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.3,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.35,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.4,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.45,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.5,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.55,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.6,
+          "pairwise_precision": 0.9459,
+          "pairwise_recall": 1.0,
+          "pairwise_f1": 0.9722,
+          "predicted_groups": 1,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.65,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.2175,
+          "pairwise_f1": 0.3572,
+          "predicted_groups": 4,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.7,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.2175,
+          "pairwise_f1": 0.3572,
+          "predicted_groups": 4,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.75,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.1508,
+          "pairwise_f1": 0.2621,
+          "predicted_groups": 4,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.8,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.0651,
+          "pairwise_f1": 0.1222,
+          "predicted_groups": 3,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.85,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.0651,
+          "pairwise_f1": 0.1222,
+          "predicted_groups": 3,
+          "true_groups": 1
+        },
+        {
+          "threshold": 0.9,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.0159,
+          "pairwise_f1": 0.0312,
+          "predicted_groups": 1,
+          "true_groups": 1
+        }
+      ],
+      "note": "Only one labelled incident exists; threshold tuned on it (demo, optimistic)."
+    }
+  },
+  "forecasting": {
+    "validation_7day": {
+      "origins": 8,
+      "horizon_days": 7,
+      "seasonal_naive": {
+        "MAE_kl": 1.038,
+        "WAPE": 0.0585,
+        "n_days": 635
+      },
+      "xgboost": {
+        "MAE_kl": 1.077,
+        "WAPE": 0.0607,
+        "n_days": 635
+      }
+    },
+    "test_7day": {
+      "origins": 8,
+      "horizon_days": 7,
+      "seasonal_naive": {
+        "MAE_kl": 1.159,
+        "WAPE": 0.0666,
+        "n_days": 633
+      },
+      "xgboost": {
+        "MAE_kl": 1.188,
+        "WAPE": 0.0682,
+        "n_days": 633
+      }
+    },
+    "month_end_test": {
+      "MAE_kl": 10.849,
+      "WAPE": 0.0204,
+      "remaining_usage_WAPE": 0.0377,
+      "interval_coverage": 0.6667,
+      "by_as_of_day": {
+        "7": 0.0316,
+        "14": 0.0191,
+        "21": 0.0105
+      }
+    },
+    "chosen_model": "seasonal_naive",
+    "xgboost_available": true,
+    "remaining_rel_err_q": [
+      -0.04042886714561664,
+      0.053939149455010875
+    ]
+  }
+}

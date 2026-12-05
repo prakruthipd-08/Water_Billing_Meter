@@ -1,0 +1,40 @@
+<mvc:View controllerName="sw.portal.controller.Shell"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m" xmlns:tnt="sap.tnt" displayBlock="true">
+  <tnt:ToolPage id="toolPage" sideExpanded="true">
+    <tnt:header>
+      <tnt:ToolHeader>
+        <Button icon="sap-icon://menu2" type="Transparent" press=".onToggleSide" tooltip="Show or hide the menu">
+          <layoutData><OverflowToolbarLayoutData priority="NeverOverflow"/></layoutData>
+        </Button>
+        <core:Icon src="sap-icon://measuring-point" size="1.3rem" color="#0070f2"/>
+        <Title text="Smart Water" level="H1"/>
+        <ObjectStatus text="{= ${session>/isStaff} ? 'Staff workspace' : 'Customer portal' }"
+                      state="{= ${session>/isStaff} ? 'Information' : 'Success' }" inverted="true"/>
+        <ToolbarSpacer/>
+        <Text text="{= 'Data as of ' + ${session>/asOf} + ' (demo)' }" class="swMuted"/>
+        <Avatar initials="{session>/initials}" displaySize="XS" backgroundColor="Accent6"/>
+        <Text text="{shell>/who}"/>
+        <Button id="switchUser" text="Switch user" icon="sap-icon://visits" press=".onSwitchUser">
+          <layoutData><OverflowToolbarLayoutData priority="NeverOverflow"/></layoutData>
+        </Button>
+      </tnt:ToolHeader>
+    </tnt:header>
+    <tnt:sideContent>
+      <tnt:SideNavigation id="sideNav" itemSelect=".onNavSelect" selectedKey="{shell>/selected}">
+        <tnt:item>
+          <tnt:NavigationList items="{shell>/items}">
+            <tnt:NavigationListItem key="{shell>key}" text="{shell>text}" icon="{shell>icon}"/>
+          </tnt:NavigationList>
+        </tnt:item>
+        <tnt:fixedItem>
+          <tnt:NavigationList>
+            <tnt:NavigationListItem key="help" text="Help: how to use" icon="sap-icon://sys-help"/>
+          </tnt:NavigationList>
+        </tnt:fixedItem>
+      </tnt:SideNavigation>
+    </tnt:sideContent>
+    <tnt:mainContents>
+      <NavContainer id="shellNav"/>
+    </tnt:mainContents>
+  </tnt:ToolPage>
+</mvc:View>

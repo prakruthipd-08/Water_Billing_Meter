@@ -1,0 +1,78 @@
+html, body { height: 100%; }
+
+/* ---------- start page ---------- */
+.swStart .sapMPageEnableScrolling { background: linear-gradient(180deg, #eaf3ff 0, #f5f6f7 320px); }
+.swStartInner { max-width: 72rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
+.swRoleCard { width: 21rem; }
+.swCustomerCard { width: auto; max-width: 44rem; margin-top: 1rem; border-left: 4px solid #188918; }
+
+/* ---------- cards and layout ---------- */
+.swCardRow { gap: 1rem; }
+.swCard {
+  background: #fff; border-radius: 12px; padding: 1.25rem;
+  box-shadow: 0 0 0 1px rgba(34, 53, 72, .08), 0 2px 6px rgba(34, 53, 72, .08);
+}
+.swWide { width: 100%; box-sizing: border-box; }
+.swTodo { width: 17rem; min-height: 15rem; }
+.swGrow { flex: 1 1 auto; }
+.swBigNumber { font-size: 2.2rem !important; }
+.swStat {
+  background: #fff; border-radius: 12px; padding: 1rem 1.25rem; min-width: 13rem;
+  box-shadow: 0 0 0 1px rgba(34, 53, 72, .08);
+}
+.swStatHighlight { border-left: 4px solid #e9730c; }
+.swPerf { width: 24rem; }
+.swSection { margin-top: 1.5rem; }
+
+/* "What do I do here?" boxes at the top of every page */
+.swHelp {
+  background: #eaf3ff; border-left: 4px solid #0070f2; border-radius: 8px; padding: .9rem 1.1rem;
+}
+.swHelp .sapMTitle { margin-bottom: .25rem; }
+
+/* key numbers on detail pages */
+.swFact { min-width: 12rem; margin: 0 1.5rem .9rem 0; }
+.swFactValue .sapMObjStatusText { font-size: 1.1rem; font-weight: 600; }
+
+/* the single "next step" box on an incident */
+.swNext { margin-top: 1rem; border-left: 4px solid #0070f2; }
+
+/* incident progress bar */
+.swSteps { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem; margin-top: 1rem; }
+.swStep { display: flex; align-items: center; gap: .4rem; color: #556b82; font-size: .875rem; padding: .25rem .5rem; border-radius: 1rem; }
+.swStepNum {
+  display: inline-flex; width: 1.5rem; height: 1.5rem; border-radius: 50%; align-items: center; justify-content: center;
+  background: #e5e9ee; color: #556b82; font-weight: 700; font-size: .8rem;
+}
+.swStepDone .swStepNum { background: #188918; color: #fff; }
+.swStepDone { color: #188918; }
+.swStepNow { background: #eaf3ff; color: #0040b0; font-weight: 700; }
+.swStepNow .swStepNum { background: #0070f2; color: #fff; }
+.swStepLine { width: 1.5rem; height: 2px; background: #d5dadd; }
+
+/* how-it-works flow on the start page */
+.swFlow { display: flex; flex-wrap: wrap; align-items: stretch; gap: .5rem; }
+.swFlowStep { flex: 1 1 10rem; background: #fff; border-radius: 10px; padding: .9rem; box-shadow: 0 0 0 1px rgba(34, 53, 72, .08); }
+.swFlowTitle { font-weight: 700; color: #1d2d3e; margin-bottom: .3rem; font-family: "72", Arial, sans-serif; }
+.swFlowText { color: #556b82; font-size: .875rem; font-family: "72", Arial, sans-serif; }
+.swFlowArrow { display: flex; align-items: center; color: #0070f2; font-size: 1.4rem; }
+
+/* help page */
+.swGuide { margin-bottom: 1rem; }
+.swGuideNum {
+  display: inline-flex !important; width: 2rem; height: 2rem; border-radius: 50%; background: #0070f2; color: #fff !important;
+  align-items: center; justify-content: center; font-weight: 700; margin-right: .75rem;
+}
+
+/* text helpers */
+.swMuted { color: #556b82 !important; }
+.swSmall { font-size: .8rem !important; }
+.swBold { font-weight: 700 !important; }
+.swWarnText { color: #b44f00 !important; font-weight: 600; }
+.swQuote { background: #f5f6f7; border-left: 3px solid #a9b4be; padding: .75rem 1rem; border-radius: 4px; }
+.swReply { color: #256f3a !important; margin-top: .25rem; }
+.swPre { font-family: Menlo, Consolas, monospace; font-size: .8rem; white-space: pre-wrap; }
+
+/* customer usage chart */
+.swChart { width: 100%; }
+.swChart svg text { font-family: "72", Arial, sans-serif; font-size: 11px; fill: #556b82; }

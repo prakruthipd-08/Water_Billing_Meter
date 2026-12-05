@@ -1,0 +1,28 @@
+<mvc:View controllerName="sw.portal.controller.staff.Messages" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page id="messagesPage" title="Messages to customers" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="About these messages" level="H3"/>
+      <Text text="A message to a customer is only created when a staff member approves it (for example when correcting a bill or closing an incident). Customers see them under “Messages from us” in their portal. In this demo nothing is emailed or texted – messages are queued only."/>
+    </VBox>
+    <Table items="{msg>/}" growing="true" growingThreshold="30" class="sapUiSmallMarginTop" noDataText="No messages have been approved yet.">
+      <columns>
+        <Column width="6rem"><Text text="To"/></Column>
+        <Column width="45%"><Text text="Message"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="About"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="Approved by"/></Column>
+        <Column><Text text="When"/></Column>
+      </columns>
+      <items>
+        <ColumnListItem>
+          <cells>
+            <Text text="{msg>customer_id}"/>
+            <Text text="{msg>message}"/>
+            <Text text="{= (${msg>related_type} === 'risk_case' ? 'Alert #' : 'Incident ') + ${msg>related_id} }"/>
+            <Text text="{path: 'msg>approved_by', formatter: '.fmtActor'}"/>
+            <Text text="{path: 'msg>created_at', formatter: '.fmtDateTime'}"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>

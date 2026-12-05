@@ -1,0 +1,86 @@
+<mvc:View controllerName="sw.portal.controller.staff.IncidentDetail"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m" xmlns:f="sap.ui.layout.form"
+          xmlns:app="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" app:parent="incidents">
+  <Page id="incidentPage" title="{i>/incident_id}" showNavButton="true" navButtonPress=".onNavBack" class="sapUiResponsiveContentPadding">
+    <headerContent>
+      <Button text="Back to all incidents" icon="sap-icon://list" press=".onAll"/>
+    </headerContent>
+    <VBox class="swCard swWide">
+      <Title text="{i>/title}" level="H2" wrapping="true"/>
+      <Text text="{= ${i>/ticket_count} + ' linked tickets · ' + ${i>/team} + ' · first ticket ' + ${i>/first} + ', last ' + ${i>/last} }" class="swMuted"/>
+      <core:HTML content="{i>/stepsHtml}"/>
+    </VBox>
+
+    <!-- The one thing to do next -->
+    <VBox class="swCard swWide swNext" visible="{= !!${i>/next/primary} }">
+      <Title text="{i>/next/title}" level="H3"/>
+      <Text text="{i>/next/text}" class="sapUiTinyMarginTop"/>
+      <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" columnsL="1" columnsM="1">
+        <Label text="Responsible team"/>
+        <Select id="incTeam" selectedKey="{i>/team}" width="100%">
+          <core:Item key="IT support" text="IT support"/>
+          <core:Item key="Billing" text="Billing"/>
+          <core:Item key="Meter operations" text="Meter operations"/>
+          <core:Item key="Field operations" text="Field operations"/>
+          <core:Item key="Customer support" text="Customer support"/>
+        </Select>
+        <Label text="{i>/next/noteLabel}" visible="{= !!${i>/next/noteLabel} }" required="{= !!${i>/next/noteRequired} }"/>
+        <TextArea id="incNote" value="{i>/note}" valueLiveUpdate="true" rows="2" width="100%" visible="{= !!${i>/next/noteLabel} }"
+                  placeholder="{i>/next/notePlaceholder}"/>
+        <Label text="Tell the customers?" visible="{= !!${i>/next/notify} }"/>
+        <CheckBox id="incNotify" selected="{i>/notify}" text="Yes, send this message to every affected customer" visible="{= !!${i>/next/notify} }"/>
+        <Label text="Message" visible="{= !!${i>/next/notify} &amp;&amp; ${i>/notify} }"/>
+        <TextArea value="{i>/message}" valueLiveUpdate="true" rows="3" width="100%" visible="{= !!${i>/next/notify} &amp;&amp; ${i>/notify} }"/>
+      </f:SimpleForm>
+      <HBox justifyContent="End">
+        <Button text="{i>/next/secondary/label}" type="Reject" press=".onStep" app:which="secondary"
+                visible="{= !!${i>/next/secondary} }" class="sapUiSmallMarginEnd"/>
+        <Button id="incPrimary" text="{i>/next/primary/label}" type="Emphasized" press=".onStep" app:which="primary"/>
+      </HBox>
+    </VBox>
+    <VBox class="swCard swWide" visible="{= !${i>/next/primary} }">
+      <MessageStrip text="{i>/next/text}" type="{= ${i>/status} === 'closed' ? 'Success' : 'Information' }" showIcon="true"/>
+    </VBox>
+
+    <Title text="Linked tickets" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <VBox class="swCard swWide">
+      <Text text="Tick tickets to keep them open after the incident is closed (an exception, e.g. the customer still has a problem), or to remove them if they are about something else."
+            visible="{i>/editable}" class="sapUiSmallMarginBottom"/>
+      <Table id="incTickets" items="{i>/tickets}" mode="{= ${i>/editable} ? 'MultiSelect' : 'None' }" includeItemInSelection="true" growing="true" growingThreshold="15">
+        <headerToolbar>
+          <OverflowToolbar style="Clear" visible="{i>/editable}">
+            <ToolbarSpacer/>
+            <Button text="Keep selected open (exception)" press=".onExceptions"/>
+            <Button text="Remove selected from this incident" press=".onUnlink"/>
+          </OverflowToolbar>
+        </headerToolbar>
+        <columns>
+          <Column width="7rem"><Text text="Ticket"/></Column>
+          <Column width="5rem"><Text text="Customer"/></Column>
+          <Column minScreenWidth="Tablet" demandPopin="true" width="10rem"><Text text="Received"/></Column>
+          <Column><Text text="Message"/></Column>
+          <Column width="10rem"><Text text="Status"/></Column>
+        </columns>
+        <items>
+          <ColumnListItem>
+            <cells>
+              <Text text="{i>complaint_id}"/>
+              <Text text="{i>customer_id}"/>
+              <Text text="{path: 'i>created_at_ist', formatter: '.fmtDateTime'}"/>
+              <Text text="{i>text_redacted}"/>
+              <ObjectStatus text="{path: 'i>status', formatter: '.fmtTicketStatus'}" state="{path: 'i>status', formatter: '.fmtTicketState'}"/>
+            </cells>
+          </ColumnListItem>
+        </items>
+      </Table>
+    </VBox>
+
+    <Title text="History" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <VBox class="swCard swWide">
+      <List items="{i>/audit}" showSeparators="Inner">
+        <StandardListItem title="{path: 'i>action', formatter: '.fmtAction'}" description="{parts: ['i>actor', 'i>details/reason'], formatter: '.fmtWho'}"
+                          info="{path: 'i>at', formatter: '.fmtDateTime'}" icon="sap-icon://history" wrapping="true"/>
+      </List>
+    </VBox>
+  </Page>
+</mvc:View>

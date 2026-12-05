@@ -1,0 +1,46 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form">
+  <Dialog id="ticketDialog" title="{= 'Ticket ' + ${t>/complaint_id} }" contentWidth="46rem" resizable="true" draggable="true">
+    <VBox class="sapUiSmallMargin">
+      <HBox justifyContent="SpaceBetween" wrap="Wrap">
+        <Text text="{= 'From customer ' + (${t>/customer_id} || 'unknown') + ' · ' + ${t>/received} }" class="swMuted"/>
+        <ObjectStatus text="{path: 't>/status', formatter: '.fmtTicketStatus'}" state="{path: 't>/status', formatter: '.fmtTicketState'}" inverted="true"/>
+      </HBox>
+      <VBox class="swQuote sapUiSmallMarginTop"><Text text="{t>/text_redacted}"/></VBox>
+      <Text text="{= ${t>/bill_id} ? 'This is a question about bill ' + ${t>/bill_id} + '.' : '' }" visible="{= !!${t>/bill_id} }" class="sapUiTinyMarginTop"/>
+      <Link text="{= 'Part of incident ' + ${t>/incident_id} + ' – open it' }" visible="{= !!${t>/incident_id} }" press=".onOpenIncident"/>
+
+      <Title text="How it was sorted" level="H4" class="sapUiSmallMarginTop"/>
+      <MessageStrip text="{t>/sortText}" type="{= ${t>/needs_manual_triage} ? 'Warning' : 'Success' }" showIcon="true"/>
+
+      <VBox visible="{t>/canAct}">
+        <Title text="What do you want to do?" level="H4" class="sapUiSmallMarginTop"/>
+        <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" columnsL="1" columnsM="1">
+          <Label text="Action"/>
+          <Select id="ticketAction" selectedKey="{t>/action}" items="{t>/actions}" width="100%">
+            <core:Item key="{t>key}" text="{t>text}"/>
+          </Select>
+          <Label text="Team" visible="{= ${t>/action} === 'assign' }"/>
+          <Select id="ticketTeam" selectedKey="{t>/category}" visible="{= ${t>/action} === 'assign' }" width="100%">
+            <core:Item key="billing" text="Billing"/>
+            <core:Item key="meter" text="Meter operations"/>
+            <core:Item key="supply" text="Field operations (supply, leaks, pressure)"/>
+            <core:Item key="portal" text="IT support (website, portal, downloads)"/>
+            <core:Item key="general" text="Customer support (anything else)"/>
+          </Select>
+          <Label text="{= ${t>/action} === 'closed' ? 'Reply to the customer' : 'Reason' }" required="true"/>
+          <TextArea id="ticketReason" value="{t>/reason}" valueLiveUpdate="true" rows="3" width="100%"
+                    placeholder="{= ${t>/action} === 'closed' ? 'The customer will see this answer in their portal' : 'Why? This is kept in the ticket history' }"/>
+        </f:SimpleForm>
+      </VBox>
+
+      <Title text="History" level="H4" class="sapUiSmallMarginTop"/>
+      <List items="{t>/history}" showSeparators="Inner">
+        <StandardListItem title="{t>title}" description="{t>text}" info="{path: 't>at', formatter: '.fmtDateTime'}" wrapping="true"/>
+      </List>
+    </VBox>
+    <buttons>
+      <Button id="ticketSave" text="Save" type="Emphasized" press=".onTicketSave" visible="{t>/canAct}"/>
+      <Button text="Close window" press=".onCloseDialog"/>
+    </buttons>
+  </Dialog>
+</core:FragmentDefinition>

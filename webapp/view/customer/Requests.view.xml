@@ -1,0 +1,24 @@
+<mvc:View controllerName="sw.portal.controller.customer.Requests" xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="cRequestsPage" title="My questions &amp; requests" class="sapUiResponsiveContentPadding">
+    <headerContent>
+      <Button id="reportBtn" text="Report a problem" icon="sap-icon://add" type="Emphasized" press=".onReport"/>
+    </headerContent>
+    <VBox class="swHelp">
+      <Title text="Everything you've asked us" level="H3"/>
+      <Text text="Each question or problem you send gets a request number. Here you can see its status and our reply. To ask about a particular bill, open it from “My bills”. For anything else (no water, a leak, the website…) press “Report a problem”."/>
+    </VBox>
+    <List items="{cr>/}" itemPress=".onPress" class="sapUiSmallMarginTop" showSeparators="Inner"
+          noDataText="You haven't sent us anything yet.">
+      <CustomListItem type="Navigation">
+        <HBox justifyContent="SpaceBetween" alignItems="Center" class="sapUiSmallMargin" wrap="Wrap">
+          <VBox width="70%">
+            <Title text="{cr>text_redacted}" level="H5" wrapping="true"/>
+            <Text text="{cr>meta}" class="swMuted swSmall"/>
+            <Text text="{cr>reply}" visible="{= !!${cr>reply} }" class="swReply"/>
+          </VBox>
+          <ObjectStatus text="{path: 'cr>status', formatter: '.fmtCustStatus'}" state="{path: 'cr>status', formatter: '.fmtCustState'}" inverted="true"/>
+        </HBox>
+      </CustomListItem>
+    </List>
+  </Page>
+</mvc:View>

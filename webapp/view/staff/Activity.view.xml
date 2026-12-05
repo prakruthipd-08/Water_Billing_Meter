@@ -1,0 +1,39 @@
+<mvc:View controllerName="sw.portal.controller.staff.Activity" xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="activityPage" title="Activity log" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="Who did what, and when" level="H3"/>
+      <Text text="Every automatic check and every staff decision is recorded here and cannot be edited. Use it to answer “who changed this bill?” or “when was this incident closed?”."/>
+    </VBox>
+    <OverflowToolbar class="sapUiSmallMarginTop" style="Clear">
+      <Label text="Show:"/>
+      <SegmentedButton selectedKey="{act>/who}" selectionChange="._apply">
+        <items>
+          <SegmentedButtonItem key="people" text="Staff decisions"/>
+          <SegmentedButtonItem key="all" text="Everything (incl. automatic)"/>
+        </items>
+      </SegmentedButton>
+      <ToolbarSpacer/>
+      <Button icon="sap-icon://refresh" tooltip="Refresh" press=".load"/>
+    </OverflowToolbar>
+    <Table items="{act>/rows}" growing="true" growingThreshold="40" noDataText="Nothing recorded yet.">
+      <columns>
+        <Column width="11rem"><Text text="When"/></Column>
+        <Column><Text text="Who"/></Column>
+        <Column><Text text="What"/></Column>
+        <Column><Text text="On"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true" width="30%"><Text text="Details"/></Column>
+      </columns>
+      <items>
+        <ColumnListItem>
+          <cells>
+            <Text text="{path: 'act>at', formatter: '.fmtDateTime'}"/>
+            <Text text="{path: 'act>actor', formatter: '.fmtActor'}"/>
+            <Text text="{path: 'act>action', formatter: '.fmtAction'}"/>
+            <Text text="{act>on}"/>
+            <Text text="{act>summary}" class="swMuted"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>

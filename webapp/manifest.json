@@ -1,0 +1,74 @@
+{
+  "_version": "1.59.0",
+  "sap.app": {
+    "id": "sw.portal",
+    "type": "application",
+    "title": "Smart Water Management",
+    "applicationVersion": { "version": "2.0.0" }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": { "desktop": true, "tablet": true, "phone": true }
+  },
+  "sap.ui5": {
+    "rootView": { "viewName": "sw.portal.view.App", "type": "XML", "id": "app" },
+    "dependencies": {
+      "minUI5Version": "1.120.0",
+      "libs": { "sap.m": {}, "sap.tnt": {}, "sap.ui.layout": {}, "sap.f": {} }
+    },
+    "models": {},
+    "resources": { "css": [] },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "type": "View",
+        "viewType": "XML",
+        "path": "sw.portal.view",
+        "controlId": "appNav",
+        "controlAggregation": "pages",
+        "async": true
+      },
+      "routes": [
+        { "name": "start", "pattern": "", "target": "start" },
+        { "name": "home", "pattern": "staff", "target": "home" },
+        { "name": "alert", "pattern": "staff/alerts/{caseId}", "target": "alert" },
+        { "name": "alerts", "pattern": "staff/alerts:?query:", "target": "alerts" },
+        { "name": "bills", "pattern": "staff/bills:?query:", "target": "bills" },
+        { "name": "complaints", "pattern": "staff/complaints:?query:", "target": "complaints" },
+        { "name": "incident", "pattern": "staff/incidents/{incidentId}", "target": "incident" },
+        { "name": "incidents", "pattern": "staff/incidents", "target": "incidents" },
+        { "name": "messages", "pattern": "staff/messages", "target": "messages" },
+        { "name": "activity", "pattern": "staff/activity", "target": "activity" },
+        { "name": "performance", "pattern": "staff/performance", "target": "performance" },
+        { "name": "guide", "pattern": "staff/help", "target": "guide" },
+        { "name": "cBill", "pattern": "customer/{customerId}/bills/{billId}", "target": "cBill" },
+        { "name": "cBills", "pattern": "customer/{customerId}/bills", "target": "cBills" },
+        { "name": "cRequests", "pattern": "customer/{customerId}/requests:?query:", "target": "cRequests" },
+        { "name": "cMessages", "pattern": "customer/{customerId}/messages", "target": "cMessages" },
+        { "name": "cGuide", "pattern": "customer/{customerId}/help", "target": "cGuide" },
+        { "name": "cHome", "pattern": "customer/{customerId}", "target": "cHome" }
+      ],
+      "targets": {
+        "start": { "name": "Start", "id": "start" },
+        "shell": { "name": "Shell", "id": "shell" },
+        "home": { "name": "staff.Home", "id": "home", "parent": "shell", "controlId": "shellNav" },
+        "alerts": { "name": "staff.Alerts", "id": "alerts", "parent": "shell", "controlId": "shellNav" },
+        "alert": { "name": "staff.AlertDetail", "id": "alertDetail", "parent": "shell", "controlId": "shellNav" },
+        "bills": { "name": "staff.Bills", "id": "bills", "parent": "shell", "controlId": "shellNav" },
+        "complaints": { "name": "staff.Complaints", "id": "complaints", "parent": "shell", "controlId": "shellNav" },
+        "incidents": { "name": "staff.Incidents", "id": "incidents", "parent": "shell", "controlId": "shellNav" },
+        "incident": { "name": "staff.IncidentDetail", "id": "incidentDetail", "parent": "shell", "controlId": "shellNav" },
+        "messages": { "name": "staff.Messages", "id": "messages", "parent": "shell", "controlId": "shellNav" },
+        "activity": { "name": "staff.Activity", "id": "activity", "parent": "shell", "controlId": "shellNav" },
+        "performance": { "name": "staff.Performance", "id": "performance", "parent": "shell", "controlId": "shellNav" },
+        "guide": { "name": "Guide", "id": "guide", "parent": "shell", "controlId": "shellNav" },
+        "cHome": { "name": "customer.Home", "id": "cHome", "parent": "shell", "controlId": "shellNav" },
+        "cBills": { "name": "customer.Bills", "id": "cBills", "parent": "shell", "controlId": "shellNav" },
+        "cBill": { "name": "customer.BillDetail", "id": "cBill", "parent": "shell", "controlId": "shellNav" },
+        "cRequests": { "name": "customer.Requests", "id": "cRequests", "parent": "shell", "controlId": "shellNav" },
+        "cMessages": { "name": "customer.Messages", "id": "cMessages", "parent": "shell", "controlId": "shellNav" },
+        "cGuide": { "name": "Guide", "id": "cGuide", "parent": "shell", "controlId": "shellNav" }
+      }
+    }
+  }
+}

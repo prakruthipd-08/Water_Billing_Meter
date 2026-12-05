@@ -1,0 +1,23 @@
+<mvc:View controllerName="sw.portal.controller.Guide" xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="guidePage" title="Help: how to use" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="{g>/title}" level="H3"/>
+      <Text text="{g>/intro}"/>
+    </VBox>
+    <VBox items="{g>/tasks}" class="sapUiSmallMarginTop">
+      <VBox class="swCard swWide swGuide">
+        <HBox alignItems="Center" justifyContent="SpaceBetween" wrap="Wrap">
+          <HBox alignItems="Center">
+            <Text text="{g>n}" class="swGuideNum"/>
+            <Title text="{g>title}" level="H3" wrapping="true"/>
+          </HBox>
+          <Button text="{g>button}" type="Emphasized" press=".onGo" icon="sap-icon://navigation-right-arrow" iconFirst="false"/>
+        </HBox>
+        <Text text="{g>why}" class="swMuted sapUiTinyMarginTop"/>
+        <List items="{path: 'g>steps', templateShareable: false}" showSeparators="None" backgroundDesign="Transparent">
+          <StandardListItem title="{g>}" icon="sap-icon://step" wrapping="true"/>
+        </List>
+      </VBox>
+    </VBox>
+  </Page>
+</mvc:View>

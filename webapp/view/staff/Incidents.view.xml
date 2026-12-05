@@ -1,0 +1,42 @@
+<mvc:View controllerName="sw.portal.controller.staff.Incidents"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="incidentsPage" title="Incidents" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="What is an incident?" level="H3"/>
+      <Text text="When several customers complain about the same thing at the same time (for example, “I can't download my invoice”), the system groups their tickets into one incident. You fix the problem once, then close every ticket and tell every customer together. Open an incident and follow the steps shown at the top."/>
+    </VBox>
+    <Table items="{inc>/}" itemPress=".onPress" class="sapUiSmallMarginTop"
+           noDataText="No incidents yet. They appear automatically when 5 or more similar complaints arrive within 24 hours.">
+      <headerToolbar>
+        <OverflowToolbar style="Clear">
+          <Title text="All incidents"/>
+          <ToolbarSpacer/>
+          <Button icon="sap-icon://refresh" tooltip="Refresh" press=".load"/>
+        </OverflowToolbar>
+      </headerToolbar>
+      <columns>
+        <Column width="35%"><Text text="Problem"/></Column>
+        <Column><Text text="Team"/></Column>
+        <Column hAlign="End"><Text text="Tickets"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="Started"/></Column>
+        <Column><Text text="Progress"/></Column>
+        <Column width="7rem" hAlign="End"/>
+      </columns>
+      <items>
+        <ColumnListItem type="Navigation">
+          <cells>
+            <ObjectIdentifier title="{inc>title}" text="{inc>incident_id}"/>
+            <Text text="{inc>team}"/>
+            <ObjectNumber number="{inc>ticket_count}"/>
+            <Text text="{path: 'inc>first_ticket_at', formatter: '.fmtDateTime'}"/>
+            <VBox>
+              <ObjectStatus text="{path: 'inc>status', formatter: '.fmtIncStatus'}" state="{path: 'inc>status', formatter: '.fmtIncState'}"/>
+              <Text text="{path: 'inc>status', formatter: '.fmtIncProgress'}" class="swMuted swSmall"/>
+            </VBox>
+            <Button text="Open" press=".onPress" type="{= ['closed','rejected'].indexOf(${inc>status}) &lt; 0 ? 'Emphasized' : 'Default' }"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>

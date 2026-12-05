@@ -1,0 +1,33 @@
+<mvc:View controllerName="sw.portal.controller.staff.Home"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="homePage" title="{= 'Welcome, ' + ${session>/displayName} }" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="What do I do here?" level="H3"/>
+      <Text text="The system checks every bill, meter reading and complaint for you. When it finds something that needs a person, it lands in the list below. Work through the cards from left to right. Every button tells you exactly what happens next – nothing is changed for a customer until you approve it."/>
+    </VBox>
+
+    <Title text="Your to-do list" level="H2" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <FlexBox wrap="Wrap" items="{home>/todo}" class="swCardRow">
+      <VBox class="swCard swTodo">
+        <HBox alignItems="Center" justifyContent="SpaceBetween">
+          <core:Icon src="{home>icon}" size="1.6rem" color="{home>color}"/>
+          <Title text="{home>count}" titleStyle="H1" class="swBigNumber"/>
+        </HBox>
+        <Title text="{home>title}" level="H3" wrapping="true" class="sapUiTinyMarginTop"/>
+        <Text text="{home>text}" class="sapUiTinyMarginTop swGrow"/>
+        <Button text="{home>button}" type="{= ${home>count} > 0 ? 'Emphasized' : 'Default' }" press=".onTodo" width="100%" class="sapUiSmallMarginTop"/>
+      </VBox>
+    </FlexBox>
+    <MessageStrip text="Nothing is waiting for you right now." type="Success" showIcon="true"
+                  visible="{= ${home>/total} === 0 }" class="sapUiSmallMarginTop"/>
+
+    <Title text="At a glance" level="H2" class="sapUiLargeMarginTop sapUiSmallMarginBottom"/>
+    <FlexBox wrap="Wrap" items="{home>/stats}" class="swCardRow">
+      <VBox class="swStat">
+        <Text text="{home>label}" class="swMuted"/>
+        <Title text="{home>value}" titleStyle="H2"/>
+        <Text text="{home>hint}" class="swMuted swSmall"/>
+      </VBox>
+    </FlexBox>
+  </Page>
+</mvc:View>

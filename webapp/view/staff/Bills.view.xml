@@ -1,0 +1,52 @@
+<mvc:View controllerName="sw.portal.controller.staff.Bills"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="billsPage" title="Bills" class="sapUiResponsiveContentPadding">
+    <headerContent>
+      <Button id="checkBillBtn" text="Test a draft bill" icon="sap-icon://inspection" type="Emphasized"
+              press=".onCheckNew" visible="{session>/canCheckBill}"/>
+    </headerContent>
+    <VBox class="swHelp">
+      <Title text="How bills are checked" level="H3"/>
+      <Text text="Every draft bill is recalculated from the customer's real meter readings and price list before it is sent. If the numbers match, the bill is approved automatically. If not, it is put on hold and an alert is created for the Billing team. Click a bill to see every check that was made."/>
+    </VBox>
+    <OverflowToolbar class="sapUiSmallMarginTop" style="Clear">
+      <Label text="Show:"/>
+      <SegmentedButton selectedKey="{bills>/filter}" selectionChange="._apply">
+        <items>
+          <SegmentedButtonItem key="on_hold" text="On hold"/>
+          <SegmentedButtonItem key="corrected" text="Corrected"/>
+          <SegmentedButtonItem key="released" text="Approved"/>
+          <SegmentedButtonItem key="all" text="All"/>
+        </items>
+      </SegmentedButton>
+      <ToolbarSpacer/>
+      <SearchField width="14rem" placeholder="Search customer or bill" liveChange=".onSearch"/>
+      <Button icon="sap-icon://refresh" tooltip="Refresh" press=".load"/>
+    </OverflowToolbar>
+    <Table items="{bills>/rows}" growing="true" growingThreshold="30" itemPress=".onPress" sticky="ColumnHeaders"
+           noDataText="No bills here. Try another filter above.">
+      <columns>
+        <Column><Text text="Bill"/></Column>
+        <Column><Text text="Customer"/></Column>
+        <Column hAlign="End"><Text text="Amount on draft"/></Column>
+        <Column hAlign="End" minScreenWidth="Tablet" demandPopin="true"><Text text="Correct amount"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="Check result"/></Column>
+        <Column><Text text="Status"/></Column>
+      </columns>
+      <items>
+        <ColumnListItem type="Navigation">
+          <cells>
+            <ObjectIdentifier title="{bills>bill_id}" text="{path: 'bills>billing_month', formatter: '.fmtMonth'}"/>
+            <Text text="{bills>customer_id}"/>
+            <Text text="{path: 'bills>amount_inr', formatter: '.fmtInr'}"/>
+            <Text text="{path: 'bills>expected_amount_inr', formatter: '.fmtInr'}"/>
+            <ObjectStatus text="{path: 'bills>error_type', formatter: '.fmtBillCheck'}"
+                          state="{= ${bills>error_type} === 'normal' ? 'Success' : 'Error' }"
+                          icon="{= ${bills>error_type} === 'normal' ? 'sap-icon://sys-enter-2' : 'sap-icon://error' }"/>
+            <ObjectStatus text="{path: 'bills>status', formatter: '.fmtBillStatus'}" state="{path: 'bills>status', formatter: '.fmtBillState'}"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>

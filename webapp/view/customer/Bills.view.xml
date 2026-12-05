@@ -1,0 +1,32 @@
+<mvc:View controllerName="sw.portal.controller.customer.Bills" xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="cBillsPage" title="My bills" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="Your bills" level="H3"/>
+      <Text text="Click a bill to see exactly how it was calculated – meter readings, water used, price and total. On the bill's page you can also ask us a question about it."/>
+    </VBox>
+    <Table items="{cb>/}" itemPress=".onPress" class="sapUiSmallMarginTop" noDataText="You don't have any bills yet.">
+      <columns>
+        <Column><Text text="Month"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="Bill number"/></Column>
+        <Column hAlign="End" minScreenWidth="Tablet" demandPopin="true"><Text text="Water used"/></Column>
+        <Column hAlign="End"><Text text="Amount"/></Column>
+        <Column><Text text="Status"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="Your questions"/></Column>
+        <Column width="7rem" hAlign="End"/>
+      </columns>
+      <items>
+        <ColumnListItem type="Navigation">
+          <cells>
+            <Title text="{path: 'cb>billing_month', formatter: '.fmtMonth'}" level="H5"/>
+            <Text text="{cb>bill_id}"/>
+            <Text text="{path: 'cb>usage_kl', formatter: '.fmtKl'}"/>
+            <ObjectNumber number="{path: 'cb>amount_inr', formatter: '.fmtInr'}" emphasized="true"/>
+            <ObjectStatus text="{path: 'cb>status', formatter: '.fmtCustBill'}" state="{path: 'cb>status', formatter: '.fmtCustBillState'}"/>
+            <Text text="{= ${cb>question_count} ? ${cb>question_count} + ' asked' : '' }"/>
+            <Button text="View" press=".onPress"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>

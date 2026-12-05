@@ -1,0 +1,68 @@
+<mvc:View controllerName="sw.portal.controller.staff.Complaints"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="complaintsPage" title="{= ${session>/role} === 'billing' ? 'Customer questions' : 'Complaints' }" class="sapUiResponsiveContentPadding">
+    <headerContent>
+      <Button id="newComplaintBtn" text="Log a new complaint" icon="sap-icon://add" type="Emphasized"
+              press=".onNew" visible="{session>/canLogComplaint}"/>
+    </headerContent>
+    <VBox class="swHelp">
+      <Title text="How complaints are handled" level="H3"/>
+      <Text text="Each complaint is read by the system and sent to the right team (Billing, Meter operations, Field operations, IT support or Customer support). If the system isn't sure, or the message sounds urgent (e.g. a burst pipe), it waits under “Needs sorting” for a person to choose the team. Click a ticket to sort it, reply to the customer, or close it."/>
+    </VBox>
+    <OverflowToolbar class="sapUiSmallMarginTop" style="Clear">
+      <Label text="Show:"/>
+      <SegmentedButton selectedKey="{cl>/view}" selectionChange="._apply">
+        <items>
+          <SegmentedButtonItem key="triage" text="Needs sorting"/>
+          <SegmentedButtonItem key="bills" text="Questions about a bill"/>
+          <SegmentedButtonItem key="open" text="All open"/>
+          <SegmentedButtonItem key="closed" text="Closed"/>
+          <SegmentedButtonItem key="all" text="All"/>
+        </items>
+      </SegmentedButton>
+      <Select selectedKey="{cl>/team}" change="._apply" width="12rem">
+        <core:Item key="" text="All teams"/>
+        <core:Item key="Billing" text="Billing"/>
+        <core:Item key="Meter operations" text="Meter operations"/>
+        <core:Item key="Field operations" text="Field operations"/>
+        <core:Item key="IT support" text="IT support"/>
+        <core:Item key="Customer support" text="Customer support"/>
+      </Select>
+      <ToolbarSpacer/>
+      <Button id="groupBtn" text="Group selected into an incident" icon="sap-icon://group" press=".onGroup"
+              visible="{session>/canIncident}" type="Emphasized" tooltip="Tick 2 or more tickets about the same problem first">
+        <layoutData><OverflowToolbarLayoutData priority="NeverOverflow"/></layoutData>
+      </Button>
+      <SearchField width="14rem" placeholder="Search text, customer, ticket" liveChange=".onSearch"/>
+      <Button icon="sap-icon://refresh" tooltip="Refresh" press=".load"/>
+    </OverflowToolbar>
+    <MessageStrip text="Tip: tick the boxes of tickets that describe the same problem and press “Group selected into an incident” to handle them together. The system also does this by itself when 5 similar tickets arrive within 24 hours."
+                  type="Information" showIcon="true" visible="{session>/canIncident}" class="sapUiTinyMarginBottom"/>
+    <Table id="complaintTable" items="{cl>/rows}" growing="true" growingThreshold="30" itemPress=".onPress" sticky="ColumnHeaders"
+           mode="{= ${session>/canIncident} ? 'MultiSelect' : 'None' }"
+           noDataText="No tickets here. Try another filter above.">
+      <columns>
+        <Column width="8rem"><Text text="Ticket"/></Column>
+        <Column width="5rem"><Text text="Customer"/></Column>
+        <Column width="30%"><Text text="Message"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="Team"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="Sorting"/></Column>
+        <Column minScreenWidth="Desktop" demandPopin="true"><Text text="About"/></Column>
+        <Column><Text text="Status"/></Column>
+      </columns>
+      <items>
+        <ColumnListItem type="Navigation">
+          <cells>
+            <ObjectIdentifier title="{cl>complaint_id}" text="{path: 'cl>created_at_ist', formatter: '.fmtDateTime'}"/>
+            <Text text="{cl>customer_id}"/>
+            <Text text="{cl>text_redacted}" maxLines="2"/>
+            <Text text="{cl>team}"/>
+            <ObjectStatus text="{cl>sortText}" state="{cl>sortState}"/>
+            <Text text="{= (${cl>bill_id} ? 'Bill ' + ${cl>bill_id} : '') + (${cl>incident_id} ? (${cl>bill_id} ? ' · ' : '') + 'Incident ' + ${cl>incident_id} : '') }"/>
+            <ObjectStatus text="{path: 'cl>status', formatter: '.fmtTicketStatus'}" state="{path: 'cl>status', formatter: '.fmtTicketState'}"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>

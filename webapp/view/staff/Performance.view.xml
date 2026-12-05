@@ -1,0 +1,21 @@
+<mvc:View controllerName="sw.portal.controller.staff.Performance" xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="performancePage" title="How well it works" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="Test results, in plain words" level="H3"/>
+      <Text text="Each part of the system was tested on months of data it had never seen. The data is synthetic (made up), so treat these numbers as a working prototype, not proof of business results."/>
+    </VBox>
+    <FlexBox wrap="Wrap" items="{perf>/cards}" class="swCardRow sapUiSmallMarginTop">
+      <VBox class="swCard swPerf">
+        <HBox alignItems="Center">
+          <core:Icon src="{perf>icon}" size="1.4rem" color="#0070f2" class="sapUiSmallMarginEnd"/>
+          <Title text="{perf>title}" level="H3" wrapping="true"/>
+        </HBox>
+        <Title text="{perf>headline}" titleStyle="H2" wrapping="true" class="sapUiSmallMarginTop"/>
+        <List items="{path: 'perf>lines', templateShareable: false}" showSeparators="None" backgroundDesign="Transparent">
+          <StandardListItem title="{perf>}" icon="sap-icon://accept" wrapping="true"/>
+        </List>
+        <Text text="{perf>caveat}" class="swMuted swSmall"/>
+      </VBox>
+    </FlexBox>
+  </Page>
+</mvc:View>

@@ -1,0 +1,48 @@
+<mvc:View controllerName="sw.portal.controller.customer.BillDetail"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m"
+          xmlns:app="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" app:parent="cBills">
+  <Page id="cBillPage" title="{= 'Bill ' + ${b>/bill_id} }" showNavButton="true" navButtonPress=".onNavBack" class="sapUiResponsiveContentPadding">
+    <headerContent>
+      <Button text="All my bills" icon="sap-icon://list" press=".onAll"/>
+    </headerContent>
+    <VBox class="swCard swWide">
+      <HBox justifyContent="SpaceBetween" alignItems="Center" wrap="Wrap">
+        <VBox>
+          <Text text="{b>/monthText}" class="swMuted"/>
+          <Title text="{b>/amountText}" titleStyle="H1"/>
+          <ObjectStatus text="{path: 'b>/status', formatter: '.fmtCustBill'}" state="{path: 'b>/status', formatter: '.fmtCustBillState'}" inverted="true"/>
+        </VBox>
+        <Button id="askBtn" text="Ask a question about this bill" icon="sap-icon://question-mark" type="Emphasized" press=".onAsk"/>
+      </HBox>
+      <MessageStrip text="{b>/note}" type="{b>/noteType}" showIcon="true" visible="{= !!${b>/note} }" class="sapUiSmallMarginTop"/>
+    </VBox>
+
+    <Title text="How this bill was calculated" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom" visible="{= ${b>/status} !== 'being_checked' }"/>
+    <VBox class="swCard swWide" visible="{= ${b>/status} !== 'being_checked' }">
+      <Table items="{b>/lines}">
+        <columns>
+          <Column><Text text="Item"/></Column>
+          <Column minScreenWidth="Tablet" demandPopin="true"><Text text="How it's worked out"/></Column>
+          <Column hAlign="End"><Text text="Amount"/></Column>
+        </columns>
+        <items>
+          <ColumnListItem>
+            <cells>
+              <ObjectIdentifier title="{= ${b>total} ? ${b>label} : '' }" text="{= ${b>total} ? '' : ${b>label} }"/>
+              <Text text="{b>how}" class="swMuted"/>
+              <ObjectNumber number="{b>value}" emphasized="{= !!${b>total} }"/>
+            </cells>
+          </ColumnListItem>
+        </items>
+      </Table>
+    </VBox>
+
+    <Title text="Your questions about this bill" level="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+    <VBox class="swCard swWide">
+      <List items="{b>/questions}" noDataText="You haven't asked anything about this bill. Use the blue button above if something looks wrong." showSeparators="Inner">
+        <StandardListItem title="{b>text_redacted}" description="{b>reply}" info="{path: 'b>status', formatter: '.fmtCustStatus'}"
+                          infoState="{path: 'b>status', formatter: '.fmtCustState'}" icon="sap-icon://comment" wrapping="true"/>
+      </List>
+    </VBox>
+  </Page>
+</mvc:View>

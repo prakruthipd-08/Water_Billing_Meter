@@ -1,0 +1,13 @@
+customer_id,customer_type,rate_inr_per_kl,monthly_fixed_charge_inr
+C001,Hotel,80,500
+C002,Office,80,500
+C003,Restaurant,80,500
+C004,Hospital,80,500
+C005,Hotel,80,500
+C006,Office,80,500
+C007,Restaurant,80,500
+C008,Hospital,80,500
+C009,Hotel,80,500
+C010,Office,80,500
+C011,Restaurant,80,500
+C012,Hospital,80,500

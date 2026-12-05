@@ -1,0 +1,56 @@
+<mvc:View controllerName="sw.portal.controller.staff.Alerts"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="alertsPage" title="Alerts to review" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="What is an alert?" level="H3"/>
+      <Text text="An alert is something the system thinks is wrong: a bill that doesn't add up, or a customer suddenly using far more water than normal. Click any row to see the evidence and make a decision. Bills with an alert are held and are not sent to the customer until you decide."/>
+    </VBox>
+    <OverflowToolbar class="sapUiSmallMarginTop" style="Clear">
+      <Label text="Show:"/>
+      <SegmentedButton id="statusFilter" selectedKey="{alerts>/status}" selectionChange=".load">
+        <items>
+          <SegmentedButtonItem key="todo" text="To do"/>
+          <SegmentedButtonItem key="progress" text="In progress"/>
+          <SegmentedButtonItem key="done" text="Done"/>
+          <SegmentedButtonItem key="all" text="All"/>
+        </items>
+      </SegmentedButton>
+      <ToolbarSpacer width="1rem"/>
+      <Label text="Type:"/>
+      <SegmentedButton id="typeFilter" selectedKey="{alerts>/type}" selectionChange=".load">
+        <items>
+          <SegmentedButtonItem key="all" text="All"/>
+          <SegmentedButtonItem key="billing" text="Wrong bills" icon="sap-icon://receipt"/>
+          <SegmentedButtonItem key="consumption" text="Unusual water use" icon="sap-icon://line-charts"/>
+        </items>
+      </SegmentedButton>
+      <ToolbarSpacer/>
+      <SearchField width="14rem" placeholder="Search customer or bill" liveChange=".onSearch"/>
+      <Button icon="sap-icon://refresh" tooltip="Refresh" press=".load"/>
+    </OverflowToolbar>
+    <Table id="alertTable" items="{alerts>/rows}" growing="true" growingThreshold="30" itemPress=".onPress"
+           noDataText="No alerts here. Try another filter above." sticky="ColumnHeaders">
+      <columns>
+        <Column width="34%"><Text text="What was found"/></Column>
+        <Column><Text text="Customer"/></Column>
+        <Column><Text text="Urgency"/></Column>
+        <Column minScreenWidth="Tablet" demandPopin="true"><Text text="When"/></Column>
+        <Column><Text text="Status"/></Column>
+        <Column width="7rem" hAlign="End"><Text text=""/></Column>
+      </columns>
+      <items>
+        <ColumnListItem type="Navigation">
+          <cells>
+            <ObjectIdentifier title="{parts: ['alerts>case_type', 'alerts>alert_type', 'alerts>bill_id'], formatter: '.fmtCaseTitle'}"
+                              text="{= 'Alert #' + ${alerts>case_id} + (${alerts>alert_count} > 1 ? ' · ' + ${alerts>alert_count} + ' readings' : '') }"/>
+            <Text text="{alerts>customer_id}"/>
+            <ObjectStatus text="{path: 'alerts>severity', formatter: '.fmtSeverity'}" state="{path: 'alerts>severity', formatter: '.fmtSeverityState'}" inverted="true"/>
+            <Text text="{path: 'alerts>last_event_at', formatter: '.fmtDateTime'}"/>
+            <ObjectStatus text="{path: 'alerts>status', formatter: '.fmtCaseStatus'}" state="{path: 'alerts>status', formatter: '.fmtCaseState'}"/>
+            <Button text="{= ${alerts>status} === 'open' ? 'Review' : 'Open' }" type="{= ${alerts>status} === 'open' ? 'Emphasized' : 'Default' }" press=".onPress"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>

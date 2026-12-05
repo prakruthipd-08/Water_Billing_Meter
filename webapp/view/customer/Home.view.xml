@@ -1,0 +1,51 @@
+<mvc:View controllerName="sw.portal.controller.customer.Home"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="cHomePage" title="{= 'Hello, ' + ${ch>/customer_id} + (${ch>/customer_type} ? ' · ' + ${ch>/customer_type} : '') }" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="Your water account at a glance" level="H3"/>
+      <Text text="See how much water you use, what this month's bill is likely to be, and your past bills. Have a question about a bill? Open “My bills”, click the bill and press “Ask a question about this bill”."/>
+    </VBox>
+
+    <FlexBox wrap="Wrap" class="swCardRow sapUiSmallMarginTop">
+      <VBox class="swStat">
+        <Text text="Water used – last 7 days" class="swMuted"/>
+        <Title text="{path: 'ch>/current/last_7d_kl', formatter: '.fmtKl'}" titleStyle="H2"/>
+        <Text text="{ch>/perDay}" class="swMuted swSmall"/>
+      </VBox>
+      <VBox class="swStat">
+        <Text text="Expected water use this month" class="swMuted"/>
+        <Title text="{path: 'ch>/forecast/month_estimate/estimated_month_usage_kl', formatter: '.fmtKl'}" titleStyle="H2"/>
+        <Text text="{ch>/usageRange}" class="swMuted swSmall"/>
+      </VBox>
+      <VBox class="swStat swStatHighlight">
+        <Text text="Estimated bill this month" class="swMuted"/>
+        <Title text="{path: 'ch>/forecast/month_estimate/estimated_bill_inr', formatter: '.fmtInr'}" titleStyle="H2"/>
+        <Text text="{ch>/billRange}" class="swMuted swSmall"/>
+        <Text text="Estimate only – not a bill" class="swSmall swWarnText"/>
+      </VBox>
+      <VBox class="swStat">
+        <Text text="Your latest bill" class="swMuted"/>
+        <Title text="{ch>/latestAmount}" titleStyle="H2"/>
+        <Text text="{ch>/latestText}" class="swMuted swSmall"/>
+        <Link text="View this bill" press=".onLatest" visible="{= !!${ch>/latest} }"/>
+      </VBox>
+    </FlexBox>
+
+    <HBox class="sapUiSmallMarginTop" wrap="Wrap">
+      <Button text="See my bills" icon="sap-icon://receipt" type="Emphasized" press=".onBills" class="sapUiSmallMarginEnd"/>
+      <Button text="Report a problem" icon="sap-icon://add" press=".onReport" class="sapUiSmallMarginEnd"/>
+      <Button text="My questions &amp; requests" icon="sap-icon://comment" press=".onRequests"/>
+    </HBox>
+
+    <Panel headerText="Daily water use – last 60 days and the next 7 days" class="swSection">
+      <core:HTML id="chart" content="&lt;div class='swChart'&gt;&lt;/div&gt;"/>
+      <Text text="{ch>/estimateNote}" class="swMuted swSmall"/>
+    </Panel>
+
+    <Panel headerText="Alerts from our team" class="swSection">
+      <List items="{ch>/alerts}" noDataText="No alerts. If our team spots unusual water use at your premises, it will be shown here after we've checked it." showSeparators="Inner">
+        <StandardListItem title="{ch>title}" description="{ch>text}" info="{ch>when}" icon="sap-icon://alert" wrapping="true"/>
+      </List>
+    </Panel>
+  </Page>
+</mvc:View>

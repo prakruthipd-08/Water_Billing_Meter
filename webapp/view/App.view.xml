@@ -1,0 +1,3 @@
+<mvc:View controllerName="sw.portal.controller.App" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" displayBlock="true">
+  <App id="appNav" height="100%"/>
+</mvc:View>

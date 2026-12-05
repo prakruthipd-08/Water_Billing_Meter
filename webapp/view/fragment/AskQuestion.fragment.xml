@@ -1,0 +1,24 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+  <Dialog id="askDialog" title="{ask>/title}" contentWidth="36rem">
+    <VBox class="sapUiSmallMargin">
+      <VBox visible="{= !${ask>/done} }">
+        <Text text="{ask>/intro}"/>
+        <Title text="1. What is it about?" level="H4" class="sapUiSmallMarginTop"/>
+        <RadioButtonGroup id="askTopics" buttons="{ask>/topics}" selectedIndex="{ask>/topic}">
+          <RadioButton text="{ask>text}"/>
+        </RadioButtonGroup>
+        <Title text="{= ${ask>/topics}[${ask>/topic}] &amp;&amp; ${ask>/topics}[${ask>/topic}].key === 'other' ? '2. Tell us more (required)' : '2. Anything else we should know? (optional)' }" level="H4" class="sapUiSmallMarginTop"/>
+        <TextArea id="askDetails" value="{ask>/details}" valueLiveUpdate="true" rows="3" width="100%" placeholder="e.g. My usage is usually around 900 kL a month"/>
+      </VBox>
+      <VBox visible="{= !!${ask>/done} }">
+        <MessageStrip text="{ask>/result}" type="Success" showIcon="true"/>
+        <Text text="You can follow it at any time under “My questions &amp; requests”. When we reply, our answer appears there." class="sapUiSmallMarginTop"/>
+      </VBox>
+    </VBox>
+    <buttons>
+      <Button id="askSend" text="Send" type="Emphasized" icon="sap-icon://paper-plane" press=".onAskSend" visible="{= !${ask>/done} }"/>
+      <Button text="See my requests" press=".onAskToRequests" visible="{= !!${ask>/done} }" type="Emphasized"/>
+      <Button text="{= ${ask>/done} ? 'Close' : 'Cancel' }" press=".onAskClose"/>
+    </buttons>
+  </Dialog>
+</core:FragmentDefinition>

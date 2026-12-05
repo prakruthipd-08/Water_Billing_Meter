@@ -1,0 +1,44 @@
+<mvc:View controllerName="sw.portal.controller.Start"
+          xmlns:mvc="sap.ui.core.mvc" xmlns:core="sap.ui.core" xmlns="sap.m">
+  <Page id="startPage" showHeader="false" class="swStart">
+    <VBox class="swStartInner">
+      <HBox alignItems="Center" class="sapUiSmallMarginBottom">
+        <core:Icon src="sap-icon://measuring-point" size="2.5rem" color="#0070f2" class="sapUiSmallMarginEnd"/>
+        <VBox>
+          <Title text="Smart Water Management" level="H1" titleStyle="H1"/>
+          <Text text="Catch wrong bills and water leaks before customers complain, and handle complaints faster."/>
+        </VBox>
+      </HBox>
+
+      <Title text="Step 1 – Who are you?" level="H2" titleStyle="H3" class="sapUiMediumMarginTop sapUiSmallMarginBottom"/>
+      <Text text="This is a demo, so there are no passwords. Pick a role to see what that person sees. You can switch at any time with the “Switch user” button at the top right." class="sapUiSmallMarginBottom"/>
+
+      <FlexBox wrap="Wrap" items="{start>/staff}" class="swCardRow">
+        <VBox class="swCard swRoleCard">
+          <HBox alignItems="Center">
+            <core:Icon src="{start>icon}" size="1.6rem" color="#0070f2" class="sapUiSmallMarginEnd"/>
+            <Title text="{start>name}" level="H3"/>
+          </HBox>
+          <Text text="{start>what}" class="sapUiSmallMarginTopBottom"/>
+          <Button text="{= 'Continue as ' + ${start>name} }" type="Emphasized" press=".onStaff" width="100%"/>
+        </VBox>
+      </FlexBox>
+
+      <VBox class="swCard swRoleCard swCustomerCard">
+        <HBox alignItems="Center">
+          <core:Icon src="sap-icon://customer" size="1.6rem" color="#188918" class="sapUiSmallMarginEnd"/>
+          <Title text="Customer" level="H3"/>
+        </HBox>
+        <Text text="A business customer (hotel, office, restaurant or hospital). Sees their water use, past bills, a bill estimate for this month, and can ask questions about a bill." class="sapUiSmallMarginTopBottom"/>
+        <Label text="Which customer account?" labelFor="custPick"/>
+        <Select id="custPick" items="{start>/customers}" width="100%" selectedKey="C001">
+          <core:Item key="{start>customer_id}" text="{start>customer_id} – {start>customer_type}"/>
+        </Select>
+        <Button text="Open customer portal" type="Success" press=".onCustomer" width="100%" class="sapUiSmallMarginTop"/>
+      </VBox>
+
+      <Title text="How the system works" level="H2" titleStyle="H3" class="sapUiLargeMarginTop sapUiSmallMarginBottom"/>
+      <core:HTML content="{start>/flow}"/>
+    </VBox>
+  </Page>
+</mvc:View>

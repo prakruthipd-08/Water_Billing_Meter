@@ -1,0 +1,15 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+  <Dialog id="reqDialog" title="{= 'Request ' + ${rq>/complaint_id} }" contentWidth="34rem">
+    <VBox class="sapUiSmallMargin">
+      <ObjectStatus text="{path: 'rq>/status', formatter: '.fmtCustStatus'}" state="{path: 'rq>/status', formatter: '.fmtCustState'}" inverted="true"/>
+      <VBox class="swQuote sapUiSmallMarginTop"><Text text="{rq>/text_redacted}"/></VBox>
+      <Link text="{= 'About bill ' + ${rq>/bill_id} + ' – view it' }" visible="{= !!${rq>/bill_id} }" press=".onOpenBill" class="sapUiTinyMarginTop"/>
+      <MessageStrip text="{rq>/reply}" type="Success" showIcon="true" visible="{= !!${rq>/reply} }" class="sapUiSmallMarginTop"/>
+      <Title text="What has happened so far" level="H4" class="sapUiSmallMarginTop"/>
+      <List items="{rq>/steps}" showSeparators="None">
+        <StandardListItem title="{rq>title}" info="{path: 'rq>at', formatter: '.fmtDateTime'}" icon="sap-icon://circle-task-2" wrapping="true"/>
+      </List>
+    </VBox>
+    <buttons><Button text="Close" press=".onReqClose"/></buttons>
+  </Dialog>
+</core:FragmentDefinition>

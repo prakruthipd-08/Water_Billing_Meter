@@ -1,0 +1,11 @@
+<mvc:View controllerName="sw.portal.controller.customer.Messages" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page id="cMessagesPage" title="Messages from us" class="sapUiResponsiveContentPadding">
+    <VBox class="swHelp">
+      <Title text="Updates about your account" level="H3"/>
+      <Text text="For example, when we corrected a bill before sending it, spotted unusual water use, or fixed a problem you reported."/>
+    </VBox>
+    <List items="{cm>/}" class="sapUiSmallMarginTop" noDataText="No messages yet." showSeparators="Inner">
+      <StandardListItem title="{cm>message}" description="{path: 'cm>created_at', formatter: '.fmtDateTime'}" icon="sap-icon://email" wrapping="true"/>
+    </List>
+  </Page>
+</mvc:View>
